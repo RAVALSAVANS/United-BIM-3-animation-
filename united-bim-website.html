@@ -1,0 +1,1397 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>United-BIM | BIM Modeling Services in USA</title>
+<style>
+:root{--bg:#060b14;--c:#ec2f56;--t:#eaf2fa;--m:#93a6bd;--l:#ffffff1a}
+*{box-sizing:border-box;margin:0}body{background:radial-gradient(at 70% 20%,#10233d,var(--bg) 60%) fixed;color:var(--t);font:16px/1.6 system-ui,sans-serif;overflow-x:hidden}
+#gl{position:fixed;inset:0;z-index:0;transition:opacity .5s}main,footer{position:relative;z-index:1}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;background:#060b14cc}
+nav img{height:38px;background:#fff;border-radius:4px}nav a{color:var(--t);text-decoration:none;margin-left:18px;font-size:13px}
+section{padding:100px 5vw}h1{font-size:clamp(34px,6vw,76px);line-height:1.05;max-width:13ch}h2{font-size:clamp(28px,4vw,48px);margin-bottom:24px}
+p{color:var(--m);max-width:60ch}.btn{display:inline-block;background:var(--c);color:#031018;padding:12px 24px;border-radius:40px;text-decoration:none;font-weight:700;margin-top:20px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.stats{display:flex;flex-wrap:wrap;gap:32px;margin-top:32px}.stats b{display:block;font-size:30px;color:var(--c)}
+#journey{height:500vh;padding:0}.pin{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 5vw 40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.chips>*{border:1px solid var(--l);border-radius:30px;padding:5px 12px;color:var(--t);background:#0b1524cc;font:13px system-ui;text-decoration:none}
+button{cursor:pointer}button.off{opacity:.35}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:#0b1524d9;border:1px solid var(--l);border-radius:14px;padding:20px;color:var(--t);text-decoration:none;transition:transform .2s,border-color .2s}
+.card:hover{border-color:var(--c)}.card p{font-size:13px}.card img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+.logos{display:flex;flex-wrap:wrap;gap:10px}.logos img{height:52px;width:110px;object-fit:contain;background:#fff;border-radius:8px;padding:6px}
+footer{padding:60px 5vw;background:#04070d}footer a{color:var(--c)}
+@media(max-width:700px){nav span a:not(:last-child){display:none}}
+.card[hidden]{display:none}.pj img{height:190px;background:#fff}
+#services{min-height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+#sv{display:flex;gap:22px;overflow-x:auto;padding:8px 0 16px}#sv .card{flex:0 0 min(360px,80vw)}#sv img{height:200px;margin-bottom:12px}#sv.pinned{overflow:visible}
+#pj{display:flex;flex-direction:column;gap:56px;max-width:860px;margin:0 auto}
+#pj .card img{height:clamp(220px,50vw,460px)}#pj b{font-size:22px}
+.js #pj .card{opacity:0;transform:translateY(-90px) scale(.95);transition:opacity .9s,transform .9s cubic-bezier(.16,1,.3,1),border-color .2s}.js #pj .card.in{opacity:1;transform:none}
+.card{overflow:hidden}.card img{transition:transform .8s cubic-bezier(.16,1,.3,1)}.card:hover img{transform:scale(1.07)}
+#map a{display:block;color:var(--m);text-decoration:none;font-size:13px}#map a:hover{color:var(--c)}
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&display=swap">
+<style>
+/* editorial services */
+#services{background:#f1eee8;color:#121212;padding-top:80px;padding-bottom:24px}
+#services h2{font:600 clamp(56px,11vw,150px)/.95 Oswald,Impact,sans-serif;text-transform:uppercase;margin-bottom:8px}
+#services>p{color:#55524c}#services br{display:none}
+#sv{counter-reset:n;gap:32px;margin-top:20px}
+#sv .card{flex:0 0 min(520px,85vw);display:flex;flex-direction:column;background:none;color:#121212;border:0;border-top:2px solid #121212;border-radius:0;padding:12px 0;counter-increment:n}
+#sv .card::before{content:"(" counter(n,decimal-leading-zero) ")";order:0;font-size:14px;margin-bottom:8px}
+#sv b{order:1;font:500 clamp(28px,3.4vw,44px)/1.05 Oswald,Impact,sans-serif;text-transform:uppercase}
+#sv p{order:2;color:#55524c;font-size:14px;margin:6px 0 14px;min-height:44px}
+#sv img{order:3;height:36vh;min-height:190px;border-radius:0;margin:0;filter:grayscale(1);transition:filter .6s,transform .8s}
+#sv .card:hover img{filter:none}
+@media(hover:none){#sv img{filter:none}}
+</style><style>
+#services.hs{display:block;overflow:visible;padding:0;min-height:0}
+.hs .pinbox{position:sticky;top:0;height:100vh;overflow:hidden;padding:70px 5vw 16px;display:flex;flex-direction:column;justify-content:center}
+.hs h2{font-size:min(10vw,12vh)!important;margin:0}
+.hs #sv{width:max-content;overflow:visible;will-change:transform;margin-top:12px;padding:0}
+.hs #sv .card{flex:0 0 min(440px,82vw);transition:none}
+.hs #sv img{height:32vh;min-height:120px}
+</style><style>
+#intro{position:fixed;inset:0;z-index:20;background:#f1eee8;color:#121212;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px;cursor:pointer;transition:opacity .8s,visibility .8s}
+#intro.done{opacity:0;visibility:hidden}
+#plan{position:relative;width:min(420px,70vw);aspect-ratio:4/3;transform-style:preserve-3d;animation:tilt 1.4s 1.8s cubic-bezier(.7,0,.2,1) forwards}
+#plan svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#121212;stroke-width:2}
+#plan svg+svg{opacity:0;animation:rise .8s calc(2.6s + var(--i)*.18s) forwards}
+#plan path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s ease forwards}
+#plan svg+svg path{animation:none;stroke-dashoffset:0}
+#intro b{font:600 clamp(30px,6vw,64px) Oswald,Impact,sans-serif;text-transform:uppercase}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes tilt{to{transform:perspective(1200px) translateY(5px) rotateX(58deg) rotateZ(-42deg)}}
+@keyframes rise{from{opacity:0;transform:translateZ(0)}to{opacity:.85;transform:translateZ(calc(var(--i)*26px))}}
+/* stacked project slides */
+#pj{max-width:980px!important;gap:14vh!important}
+#pj .card{position:sticky;top:84px;background:#0b1524;box-shadow:0 -20px 50px #0009}
+#pj .card img{height:min(58vh,520px)!important}
+</style><style id="light-theme">
+:root{--bg:#f1eee8;--c:#ec2f56;--t:#121212;--m:#55524c;--l:#1212121f;color-scheme:light}
+body{background:radial-gradient(at 70% 20%,#fff,var(--bg) 60%) fixed}
+h1,h2{font-family:Oswald,Impact,sans-serif;font-weight:600;text-transform:uppercase}
+nav{background:#f1eee8e6;border-bottom:1px solid var(--l)}
+.btn{color:#fff}
+.hero,.pin{text-shadow:0 0 12px #f1eee8,0 0 4px #f1eee8}
+.hero .btn{text-shadow:none}
+.chips>*{background:#ffffffe0;text-shadow:none}
+.card,#pj .card{background:#fff}
+#sv .card{background:none}
+#pj .card{box-shadow:0 -12px 36px #1212121f}
+footer{background:#e6e1d6}
+</style><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+<style>
+#services.sw{display:block;overflow:visible;padding:0;min-height:0}
+.sw .pinbox{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;padding:76px 5vw 20px;display:flex;flex-direction:column;justify-content:center}
+.sw h2{font-size:min(11vw,11vh)!important;margin:0;color:#121212}
+.sw .swiper{width:100%;overflow:visible;margin:18px 0 0}
+.sw #sv{user-select:none;gap:0;overflow:visible;margin:0;padding:0}
+.sw #sv .card{width:min(460px,80vw);flex:0 0 auto;height:auto;padding:18px;background:#fff;border:1px solid #1212121a;border-radius:20px;box-shadow:0 18px 40px #12121214;transition:box-shadow .3s,border-color .3s}
+.sw #sv .card::before{color:#ec2f56;font-weight:700}
+.sw #sv b{font-size:clamp(24px,2.6vw,36px)}
+.sw #sv img{width:100%;height:32vh;min-height:130px;border-radius:12px;filter:grayscale(.9)}
+.sw #sv .swiper-slide-active{border-color:#ec2f56;box-shadow:0 26px 60px #ec2f5633}
+.sw #sv .swiper-slide-active img{filter:none}
+.bar{display:flex;align-items:center;gap:16px;margin-top:20px;font:600 18px Oswald,sans-serif}
+.bar i{flex:1;height:3px;background:#1212121f}.bar i s{display:block;height:100%;background:#ec2f56;transform-origin:left;transform:scaleX(0)}
+@media(max-width:700px){.sw h2{font-size:14vw!important}.sw>.pinbox>p{font-size:13px}.sw #sv img{height:26vh}}
+@media(max-height:560px){.sw>.pinbox>p,.sw #sv p{display:none}.sw #sv img{height:26vh;min-height:80px}}
+</style><style>section{scroll-margin-top:60px}.chips button.on{background:#ec2f56;color:#fff}.pane{margin-top:14px;max-width:760px}
+.ba{position:relative;max-width:900px;border-radius:14px;overflow:hidden}.ba svg{display:block;width:100%}#bb{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}#br{width:100%;max-width:900px;accent-color:#ec2f56}
+details{max-width:860px;margin-bottom:10px;display:block}summary{cursor:pointer}
+#cf{display:grid;gap:10px;max-width:560px;margin-top:20px}#cf input,#cf select,#cf textarea{font:inherit;padding:12px;border:1px solid var(--l);border-radius:10px;background:#fff;color:#121212}#cf .btn{border:0;margin:0;color:#fff}
+#contact>img{max-width:160px;margin-top:24px}nav span{white-space:nowrap}@media(max-width:1000px){nav span a{display:none}nav span a:last-child{display:inline}}
+</style><meta name="description" content="United-BIM: BIM modeling, MEP-FP coordination and clash detection services for AEC teams in the USA."><style>#film{height:900vh;padding:0;background:#050c18;color:#eaf2fa}.fp{position:sticky;top:0;height:100vh;overflow:hidden;background:radial-gradient(ellipse at 68% 32%,#0e2748,#050c18 64%)}.fp canvas{position:absolute;inset:0;width:100%;height:100%}
+.fh{position:absolute;top:70px;left:5vw;right:5vw;display:flex;justify-content:space-between;font:12px monospace;text-transform:uppercase;letter-spacing:.15em;pointer-events:none}.fh a{color:#eaf2fa;pointer-events:auto;margin-left:10px}
+#fc>div{position:absolute;left:5vw;bottom:110px;max-width:min(520px,90vw);visibility:hidden;text-shadow:0 2px 12px #000}#fc h2{margin:6px 0 10px;font-size:clamp(26px,4vw,48px);line-height:1.1}#fc p{color:#c3d2e6}
+#fr{position:absolute;bottom:18px;left:5vw;right:5vw;flex-wrap:nowrap;overflow-x:auto}#fr button{color:#eaf2fa;background:#0b1524cc;border-color:#ffffff33;white-space:nowrap}#fr button.on{background:#ec2f56}</style><script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"}}</script><style>#trust{overflow:hidden;background:#fff}#tw{overflow:hidden;max-width:900px;margin:0 auto}#qt{display:flex;transition:transform .8s cubic-bezier(.65,0,.35,1)}
+#qt .card{flex:0 0 100%;border:0;border-top:3px solid #ec2f56;background:#f7f5f1;padding:clamp(24px,5vw,56px);font-size:clamp(18px,2.2vw,26px);line-height:1.55;text-align:center;transform:none!important}#qt .card p{margin:22px auto 0;font-size:14px;font-weight:700}
+.tn{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:20px}.tn>button{width:44px;height:44px;border-radius:50%;border:1px solid #12121233;background:none;color:#121212;font-size:18px}.tn>button:hover{background:#ec2f56;color:#fff}
+#td button{width:9px;height:9px;border:0;border-radius:9px;padding:0;margin:0 4px;background:#12121233;transition:.4s}#td button.on{width:28px;background:#ec2f56}
+.bw{text-align:center;margin:64px auto 20px;letter-spacing:.2em;text-transform:uppercase;font-size:12px}
+.mq{display:flex;width:max-content;margin-bottom:18px;animation:mq 32s linear infinite}.mq.rv{animation-direction:reverse}#lg:hover .mq{animation-play-state:paused}
+#lg{margin:0 -5vw;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq img{width:170px;height:88px;object-fit:contain;padding:14px;margin-right:18px;border:1px solid #1212121a;border-radius:14px;background:#fff}
+@keyframes mq{to{transform:translateX(-50%)}}</style><style>.bw{margin:64px -5vw 0;max-width:none;padding:40px 5vw 8px;background:#fff;border-top:1px solid #12121214;color:#121212;font:600 clamp(26px,3.6vw,44px)/1.2 Oswald,Impact,sans-serif;letter-spacing:.04em}
+.bw::after{content:"";display:block;width:72px;height:4px;border-radius:4px;background:#ec2f56;margin:12px auto 0}
+#lg{background:#fff;padding:14px 0 6px}.mq{padding:12px 0;margin:0}
+.mq img{transition:transform .35s,box-shadow .35s,border-color .35s}
+.mq img.hl{transform:scale(1.12)}</style><style>#film{background:#eef3f8;color:#121212}.fp{background:#eef3f8}.fh a{color:#121212}
+#fc>div{text-shadow:none;background:#ffffffd9;border:1px solid #12121214;border-radius:16px;padding:18px 22px;box-shadow:0 12px 32px #1b2a4014}
+#fc p{color:#444c58}#fc small{filter:brightness(.55)}#fc .chips>*{background:#fff;color:#121212}
+#fr button{background:#fff;color:#121212;border-color:#12121222}#fr button.on{background:#ec2f56;color:#fff}
+@media(max-width:700px){#fc>div{bottom:72px;left:4vw;max-width:92vw;padding:12px 14px}#fc p{font-size:13px}}</style></head><body>
+<div id="intro" aria-hidden="true"><div id="plan"><svg viewBox="0 0 400 300"><path pathLength="1" d="M20 20H380V280H20Z M20 130H150V20 M150 130V200 M150 240V280 M250 20V110 M250 150V190H380 M250 190V280 M150 200a40 40 0 0 1 40 40 M250 110a40 40 0 0 0 40 40"/></svg></div><b>United-BIM</b><small>From floor plan to coordinated model · tap to skip</small></div>
+<script>(()=>{const i=document.getElementById('intro'),p=document.getElementById('plan'),end=()=>i.classList.add('done');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return i.remove();
+for(let n=1;n<=5;n++){const c=p.firstElementChild.cloneNode(true);c.style.setProperty('--i',n);p.append(c)}
+i.onclick=end;setTimeout(end,4800)})();</script>
+<canvas id="gl"></canvas>
+<nav><img src="https://www.united-bim.com/wp-content/uploads/2025/01/United-BIM-Logo500-614.jpg" alt="United-BIM"><span><a href="#services">Services</a><a href="#projects">Projects</a><a href="#film">3D Film</a><a href="#why">Why Us</a><a href="#sectors">Sectors</a><a href="#events">Events</a><a href="#contact">Contact</a></span></nav>
+<main>
+<section class="hero"><h1>BIM Modeling Services in USA</h1><p>BIM modeling and coordination that helps AEC teams deliver projects with accuracy and confidence, with quality, speed and a consultative approach.</p>
+<div><a class="btn" href="https://www.united-bim.com/contact-us/">Get a Free Quote</a></div>
+<div class="stats"><div><b>12+</b>Years in business</div><div><b>1,000+</b>BIM projects delivered</div><div><b>10+</b>Sectors</div><div><b>ISO/IEC</b>27001:2022 certified</div></div><p style="margin-top:30px">↓ Scroll to build</p></section>
+<section id="journey"><div class="pin"><h2 id="st">Wireframe</h2><p id="sd"></p><div class="chips" id="layers"></div><p style="font-size:12px">Drag sideways to rotate. Tap a system to show or hide it.</p></div></section>
+<section id="services"><h2>Services</h2><p>End-to-end BIM for every project stage, delivered across the United States, Canada, United Kingdom, Australia and New Zealand.</p><br><div id="sv"></div></section>
+<section id="projects"><h2>Our BIM Projects</h2><div class="chips" id="pf"></div><br><div id="pj"></div></section>
+<section id="trust"><h2>Trusted by AEC Teams Across the USA</h2><div id="tw"><div id="qt"></div></div><div class="tn"><button aria-label="Previous testimonial">←</button><span id="td"></span><button aria-label="Next testimonial">→</button></div><p class="bw">Brands We’ve Worked With</p><div id="lg"></div></section>
+<section id="film" aria-label="Inside a coordinated building"><div class="fp"><canvas></canvas><div class="fh"><span>Inside a coordinated building</span><span><b id="fn"></b> <a href="#why">Skip film</a></span></div><div id="fc"></div><div class="chips" id="fr"></div></div></section>
+<section id="why"><h2>Why Choose United BIM for Your Projects?</h2><p>We are a trusted BIM services company committed to delivering peace of mind and value through high-quality outputs, fast turnaround times, and a consultative approach tailored to each client’s needs.</p><br><a class="btn" href="https://www.united-bim.com/about-united-bim-services/">Read about United-BIM</a> <a class="btn" href="https://www.united-bim.com/wp-content/uploads/2026/06/United-BIM-Company-Brochure-Ver-june-2026.pdf">Download our brochure</a></section><section id="sectors"><h2>Sectors</h2><div class="grid" id="sc"></div></section>
+<section id="events"><h2>Events &amp; Expos</h2><div class="grid"><a class="card" href="https://www.united-bim.com/autodesk-university-2026"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2026/10/Autodesk-University-2026-Las-Vegas-Event-Image.webp" alt="AU 2026, Las Vegas"><b>AU 2026, Las Vegas</b></a><a class="card" href="https://www.united-bim.com/the-new-york-build-2026/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2026/07/New-York-Expo-2026-event-image-1.webp" alt="New York Build 2026"><b>New York Build 2026</b></a><a class="card" href="https://www.united-bim.com/the-new-york-build-2025/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2026/07/4.webp" alt="New York Build 2025"><b>New York Build 2025</b></a><a class="card" href="https://www.united-bim.com/aia-event-2025/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2026/07/1.webp" alt="AIA25, Boston"><b>AIA25, Boston</b></a><a class="card" href="https://www.united-bim.com/cacx-2022/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2026/07/Interacting_BIM_CACX2022.webp" alt="CACX 2022"><b>CACX 2022</b></a><a class="card" href="https://www.united-bim.com/cacx-2021/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2026/07/AIA-CACX21-Interaction-Photos-by-United-BIM.webp" alt="CACX 2021"><b>CACX 2021</b></a><a class="card" href="https://www.united-bim.com/about-united-bim-services/cacx-2019-architecture-conference-expo-aia-ct-event/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2026/07/Booth-Set-up-at-CACX-2019-AIA-CT-Event-Exhibitor-and-Sponsor-by-United-BIM.webp" alt="CACX 2019"><b>CACX 2019</b></a></div><br><br><h2>Resources</h2><div class="grid"><a class="card" href="https://www.united-bim.com/infographic-vdc-bim-coordination-dashboard-for-gatekeeper-meeting/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2020/10/VDC-BIM-Coordination-Dashboard-for-Gatekeeper-Meeting_Ver16Oct2020.jpg" alt="VDC/BIM Coordination Dashboard"><b>VDC/BIM Coordination Dashboard</b></a><a class="card" href="https://www.united-bim.com/infographic-mep-coordination-workflow-relation-with-lod/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2020/08/MEP-Construction-Coordinaton-Workflow-by-United-BIM.jpg" alt="MEP Coordination Workflow"><b>MEP Coordination Workflow</b></a><a class="card" href="https://www.united-bim.com/scan-to-bim-execution-plan-checklist/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2020/08/Scan-to-BIM-Execution-Plan-Checklist-by-United-BIM.jpg" alt="Scan to BIM Execution Plan"><b>Scan to BIM Execution Plan</b></a><a class="card" href="https://www.united-bim.com/10-design-coordination-checklists/"><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2020/08/10-Downloadable-Coordination-Checklists_by-United-BIM..jpg" alt="10 Design Coordination Checklists"><b>10 Design Coordination Checklists</b></a></div><br><br><h2>Latest blogs</h2><div class="chips" id="bl"></div></section>
+<section><h2>Supporting BIM projects across the US</h2><div class="chips" id="us"></div></section>
+<section id="all"><h2>Explore everything</h2><div class="grid" id="map"></div></section>
+<section id="contact"><h2>Have a BIM project to discuss?</h2><p>60 Darlin Street, Suite 202, East Hartford, CT 06108 · <a href="tel:+18603177105">(860) 317-7105</a></p>
+<form id="cf"><input name="Name" placeholder="Your name" aria-label="Your name" required><input name="Email" type="email" placeholder="Work email" aria-label="Work email" required><select name="Service" aria-label="Service"><option>BIM Consulting</option><option>Clash Detection</option><option>MEPFS Coordination</option><option>BIM Architectural</option><option>BIM Structural</option><option>BIM MEPFS</option><option>Scan to BIM</option><option>CAD / PDF to BIM</option><option>Others</option></select><textarea name="Details" rows="4" placeholder="Project details" aria-label="Project details" required></textarea><button class="btn">Open email draft</button><p>This opens your email app with the details filled in. Send it from there.</p></form><img loading="lazy" src="https://www.united-bim.com/wp-content/uploads/2026/06/United-BIM-ISOIEC-270012022-Certified-image.webp" alt="ISO/IEC 27001:2022 certified"></section>
+</main>
+<footer><b>United-BIM Inc</b><p>For AEC, Through BIM, UNITED-ly. Peace of Mind through Quality, Speed and a Consultative Approach.</p><p>60 Darlin Street, Suite 202, East Hartford, CT 06108<br><a href="tel:+18603177105">(860) 317-7105</a> · <a href="mailto:info@united-bim.com">info@united-bim.com</a><br>D-U-N-S 081321190 · <a href="https://www.linkedin.com/company/united-bim/">LinkedIn</a> · <a href="https://www.youtube.com/channel/UCmo3YS9QLzvxzduDd3AuvqA">YouTube</a> · <a href="https://www.instagram.com/unitedbim/">Instagram</a></p><p>© 2026 United-BIM Inc.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const U='https://www.united-bim.com/',W=U+'wp-content/uploads/',$=i=>document.getElementById(i);
+const rows=s=>s.trim().split('\n').map(r=>r.split('~'));
+// name~details~path~system
+$('sv').innerHTML=rows(`BIM Consulting~BIM adoption, execution plan, Revit templates, automation, team coordination~bim-consulting-services/~0
+Architectural BIM~Drafting, 2D CAD and Revit 3D, families, site plans, SD/DD/CD sets~architectural-bim/~2
+MEP-FP Modeling~3D modeling and drafting, families, coordination, shop drawings, 4D and 5D~mep-bim-services/~3
+Structural BIM~Revit structural, rebar, precast and concrete, steel detailing, shop drawings~structural-bim-services/~1
+BIM Coordination~On-site and off-site: architectural, structural, MEP, fire protection, telecom~vdc-bim-coordination-services/~3
+Clash Detection~Hard, soft and tolerance clashes with clash reports~clash-detection-services-clash-report-generation/~3
+Revit Family Creation~Parametric and custom families for AEC, furniture and product manufacturers~revit-family-creation-services/~2
+Scan to BIM~Point cloud to Revit up to LOD 500, as-built drawings, quantity take-off~point-cloud-scan-to-bim-services/~0
+CAD / PDF to BIM~PDF, CAD, photos, hand sketches and single line drawings to BIM~pdf-cad-to-bim-services-conversion-modeling/~0
+Construction Gatekeeping~Coordination, clash reports, 4D/5D, shop and as-built drawings, FM~construction-gatekeeping-services/~1
+Electrical Design~Lighting, emergency power, load, fault level and voltage drop calculations~electrical-engineering-design-services/~4
+Underground Utility Locating~Power, communication, gas, water, sewer and drain lines~underground-utility-locating-services/~5
+3D Rendering~Architectural visualization~architectural-visualization-3d-rendering-services/~2
+4D and 5D BIM~Construction simulation, scheduling and cost estimation~4d-bim-construction-scheduling-simulation-services/~1`).map(([n,d,p,s])=>`<a class="card" data-s="${s}" href="${U+p}"><b>${n}</b><p>${d}</p></a>`).join('');
+$('pj').innerHTML=rows(`Healthcare Facility, MEP-FP~Healthcare~mep-bim-coordination-healthcare-facility~2026/12/MEP-BIM-Modeling-and-Coordination-for-a-Healthcare-Facility.webp
+Data Center Cooling, Indiana~Data Center~mechanical-bim-modeling-data-center-indiana~2026/12/Mechanical-BIM-Modeling-for-Data-Center-Cooling-Infrastructure-in-Indiana-project.webp
+Multi-Terminal Airport Renovation~Infrastructure~architectural-bim-airport-terminal-renovation-fort-lauderdale~2026/12/650x400Case-Study-Airport-Images-01.webp
+Higher Education Complex, Florida~Education~mep-bim-modeling-higher-education-complex-florida~2026/09/650x400-Edited-Image-01.webp
+Airport Parking Garage, Florida~Infrastructure~structural-bim-modeling-airport-parking-garage-florida~2026/09/Structural-BIM-Modeling-Services-for-Airport-Parking-Garage-Project-in-Florida-by-united-bim.webp
+147,900 sq ft Mission-Critical Data Center~Data Center~clash-coordination-and-bim-services-for-data-center~2026/01/Clash-Coordination-BIM-Services-for-Data-Center-Project-in-USA-feature-imge.webp
+Data Center Electrical, Kansas City~Data Center~electrical-bim-clash-detection-data-center-kansas-city~2026/07/Cover-page-data-centre-project-in-kansas.webp
+G+7 Apartments, Boston~Residential~mep-clash-coordination-project-boston~2026/07/BIM-Coordination-VDC-Services-for-High-Rise-Apartment-Project-in-Boston-USA.webp
+Water Treatment Plant~Infrastructure~bim-services-for-water-treatment-plant-in-usa~2026/05/BIM-Services-for-Water-Treatment-Plant-in-USA-by-United-BIM.webp
+Boston Medical Center~Healthcare~mep-modeling-coordination-services-boston-medical-center-project~2026/05/MEP-Modeling-services-for-a-Boston-Medical-Center-by-United-BIM-Inc.jpg.webp
+Residential Tower Plumbing, New Jersey~Residential~plumbing-coordination-residential-tower-project-nj~2026/05/Plumbing-Model-for-a-residential-tower-project-in-New-Jersey.jpg.webp
+Airport Electrical Coordination, New York~Infrastructure~electrical-coordination-services-international-airport-project~2026/05/Electrical-Coordination-for-an-Airport-Project-in-NY-by-United-bim.webp
+Residential Project, Dallas~Residential~mep-clash-coordination-services-residential-project-texas~2026/05/MEP-Modeling-and-Coordination-Services-for-a-Residential-Tower-Project-by-United-BIM-Inc.jpg.webp
+577,707 sq ft Education Facility, Princeton~Education~mepfp-modeling-clash-detection-services-for-educational-project-new-jersey~2026/05/MEP-BIM-Modeling-and-Coordinaton-Services-for-Education-Project-in-New-Jersey.jpg.webp
+Middle School, Connecticut~Education~mepfp-modeling-and-clash-detection-services-middle-school~2026/05/MEPFP-Modeling-and-Clash-Detection-Services-for-a-Middle-School-Project-in-Connecticut-by-united-bim.webp
+Six-Story Hotel Scan to BIM, Aruba~Hospitality~point-cloud-scan-to-bim-services-hotel-project~2026/05/Point-Cloud-Scan-to-BIM-for-Hotel-Project-in-Aruba-by-united-BIM.webp
+Hotel Project, Framingham~Hospitality~bim-modeling-coordination-services-hotel-project~2026/05/BIM-Modeling-Coordination-Services-for-Hotel-Project-in-Framingham-MA-by-United-BIM.webp
+Proton Healthcare Facility, Connecticut~Healthcare~bim-modeling-coordination-services-proton-healthcare-connecticut~2026/05/Proton-Therapy-Healthcare-Facility-Modeling-Services-by-United-BIM.jpg.webp`).map(([n,k,p,i])=>`<a class="card pj" data-k="${k}" href="${U}portfolio/${p}/"><img loading="lazy" src="${W+i}" alt="${n}"><p>${k}</p><b>${n}</b></a>`).join('');
+$('pj').insertAdjacentHTML('beforeend',"<a class=\"card pj\" data-k=\"Residential\" href=\"https://www.united-bim.com/portfolio/mep-fp-services-apartment-project-boston/\"><p>Residential</p><b>MEP-FP/FA BIM Modeling & Coordination for Apartment Project in Boston, MA</b></a><a class=\"card pj\" data-k=\"Infrastructure\" href=\"https://www.united-bim.com/portfolio/bim-modeling-clash-coordination-railway-usa-project/\"><p>Infrastructure</p><b>BIM Modeling, Clash Coordination & Construction Documentation for 95,300-SQFT Railway Infrastructure Project in USA</b></a><a class=\"card pj\" data-k=\"Residential\" href=\"https://www.united-bim.com/portfolio/bim-services-renovation-multi-family-apartment-hartford-ct/\"><p>Residential</p><b>Architectural, Structural & MEPFP BIM Coordination for 54,662-SQFT 46-Unit Multifamily Apartment Renovation in Hartford, CT</b></a><a class=\"card pj\" data-k=\"Hospitality\" href=\"https://www.united-bim.com/portfolio/bim-services-fairfield-inn-suites-massachusetts/\"><p>Hospitality</p><b>Hotel BIM Modeling & Coordination for Fairfield Inn & Suites Hotel in Massachusetts</b></a>");
+$('pf').innerHTML=['All','Data Center','Healthcare','Residential','Education','Hospitality','Infrastructure'].map(k=>`<button>${k}</button>`).join('');
+$('pf').onclick=e=>{const k=e.target.textContent;if(e.target.tagName==='BUTTON')document.querySelectorAll('.pj').forEach(c=>c.hidden=k!=='All'&&c.dataset.k!==k)};
+$('sc').innerHTML=rows(`Data Center~2026/01/Clash-Coordination-BIM-Services-for-Data-Center-Project-in-USA-feature-imge.webp
+Commercial~2019/12/Fort-Lauderdale-Aquatic-Facility-Architectural-Modeling-Services-by-United-BIM.jpg
+Residential~2026/07/BIM-Coordination-VDC-Services-for-High-Rise-Apartment-Project-in-Boston-USA.webp
+Hospitality~2022/12/Architectural-Model-for-Hospitality-Project.jpg
+Healthcare~2022/12/3D-Architectural-Rendering-of-Healthcare-Project.jpg
+Educational~2022/12/Scan-to-BIM-model-for-Educational-Project.jpg
+Industrial~2022/12/Architectural-Modeling-for-Industrial-Project.jpg
+Retail~2019/11/Patidar-House-Architectural-Modeling-Services-by-United-BIM-650x400-1.jpg
+Federal / Government~2024/12/Image-2_Federal-Project.webp
+Community~2019/12/Bloomfield-Methodist-Church-Architectural-Modeling-Services-by-United-BIM-650x400-1.jpg`).map(([n,i])=>`<div class="card"><img loading="lazy" src="${W+i}" alt="${n}"><b>${n}</b></div>`).join('');
+$('qt').innerHTML=rows(`The ceiling space was brutally tight. United-BIM helped us separate real clashes from noise and gave us coordination comments that were actually usable in the field. That saved a lot of back-and-forth.~MEP Project Manager · Healthcare Renovation, Dallas
+The scan-to-model work was clean and practical. United-BIM didn’t over-model unnecessary areas, which we appreciated. The final Revit model gave our design team enough confidence to move forward without second-guessing existing conditions.~Design Manager · Commercial Facility, Chicago
+We had tried creating families before, but they were too heavy and inconsistent. United-BIM rebuilt the catalog with proper parameters, cleaner geometry, and a much better experience for designers using them every day.~BIM Content Manager · Revit Family Library, Tampa`).map(([q,a])=>`<div class="card">“${q}”<p>${a}</p></div>`).join('');
+$('lg').innerHTML='Fedex Dominos Fairfield Starbucks Uconn-Health Hampton-Inn McDDonalds Thermo-Fisher IHG Holiday-Inn Hilton Hartford-Hospital Mariott Princeton Utep Yamaha'.split(' ').map(n=>`<img loading="lazy" src="${W}2024/10/${n}.webp" alt="${n}">`).join('');
+const chips=(id,s)=>$(id).innerHTML=rows(s).map(([n,p])=>`<a href="${U+p}">${n}</a>`).join('');
+chips('bl',`Foundation Plan Drawings~blog/foundation-plan-drawings/
+Contract vs Working Drawings~blog/contract-drawings-vs-working-drawings/
+Adaptive Reuse and Scan to BIM~blog/adaptive-reuse-architecture-scan-to-bim/
+Data Center Design to Construction~blog/data-center-design-to-construction/`);
+$('us').innerHTML='New York,Texas,Massachusetts,Illinois,Florida,California,Nevada,Arizona,Virginia,Washington,Tennessee,Georgia,North Carolina,Pennsylvania,Colorado,Kansas,Ohio,Utah,Minnesota,Maryland,Michigan,Oregon,Connecticut,New Jersey,New Hampshire,Rhode Island,West Virginia,South Carolina,Indiana,Iowa,Washington DC,Missouri,Wisconsin'.split(',').map(s=>`<span>${s}</span>`).join('');
+
+// real images on service cards
+'2026/05/Revit-Architectural-Modeling-for-Educational-Project-by-United-BIM.webp|2022/12/Architectural-Model-for-Hospitality-Project.jpg|2026/12/MEP-BIM-Modeling-and-Coordination-for-a-Healthcare-Facility.webp|2026/05/Structural-Modeling-LOD-400-by-United-BIM.jpg.webp|2026/07/BIM-Coordination-VDC-Services-for-High-Rise-Apartment-Project-in-Boston-USA.webp|2026/01/Clash-Coordination-BIM-Services-for-Data-Center-Project-in-USA-feature-imge.webp|2024/12/Image-4_Revit-Family-Creation.webp|2026/05/Point-Cloud-Scan-to-BIM-for-Hotel-Project-in-Aruba-by-united-BIM.webp|2026/05/Architectural-BIM-Modeling-for-Commercial-Project-in-Connecticut-by-United-BIM.webp|2026/06/BIM-Coordination-and-4D-Planning-Services-for-Transportation-Facility-Project-in-Florida.webp|2026/07/Cover-page-data-centre-project-in-kansas.webp|2026/05/Architectural-Structural-BIM-for-Drainage-Structure-Project-USA-by-United-BIM.webp|2026/05/Commercial-Bank-3D-Rendering-Services-by-United-BIM.jpg.webp|2024/12/Image-1_4D-BIM-Image.webp'.split('|').forEach((f,i)=>{const c=$('sv').children[i];if(c)c.insertAdjacentHTML('afterbegin',`<img src="${W+f}" alt="${c.querySelector('b').textContent}">`)});
+// all site links
+const M={'BIM Outsourcing':'BIM Outsourcing~bim-outsourcing-services-usa,BIM Services~bim-services,Rebar Detailing~structural-rebar-detailing-services,Precast Modeling~structural-precast-modeling-detailing-services,BIM for FM~lod-500-bim-modeling-services-facility-management,BIM as per CT DAS~bim-guidelines-ct-das',
+'Architectural':'Architectural Outsourcing~architectural-bim-outsourcing-services,Architectural Drafting~architectural-cad-drafting-services',
+'MEP':'MEP Outsourcing~mep-bim-outsourcing-services,MEP Drafting~mep-drafting-services,Mechanical/HVAC Modeling~mechanical-hvac-modeling,Electrical Modeling~electrical-bim-services,Plumbing Modeling~plumbing-bim-services,Fire Protection~mep-bim-services/fire-protection-sprinkler-modeling,Mechanical Coordination~mechanical-coordination-services,Electrical Coordination~electrical-coordination-services,Plumbing Coordination~plumbing-coordination-services',
+'Construction':'Construction BIM~construction-bim-services,5D Cost Estimation~5d-bim-cost-estimation-quantity-take-off-services,LOD 400~lod-400-bim-services,Shop Drawings~shop-drawings-services,Quantity Takeoff~quantity-takeoff-services',
+'Revit Families':'Outsourcing~revit-family-creation-outsourcing-services,Building Products~revit-family-creation-services/building-and-construction-product-manufacturers,Equipment~revit-family-creation-services/equipment-and-product-manufacturers,Furniture~revit-family-creation-services/furniture-manufactures-designers,BIM Content~bim-content-creation-services',
+'Sectors':'Data Center~sectors/bim-for-data-centers,Federal~federal-government,Commercial~sectors/bim-services-for-commercial-projects,Hospitality~sectors/bim-services-hospitality,Healthcare~sectors/bim-modeling-healthcare-facility,Residential~sectors/bim-for-residential,Educational~sectors/bim-modeling-educational-facilities,Infrastructure~infrastructure-bim-services',
+'Portfolios':'All Projects~our-work,Commercial~our-work/commercial-projects,Residential~our-work/residential-projects,Hospitality~our-work/hospitality-projects,Healthcare~our-work/healthcare-projects,Industrial~our-work/industrial-projects,Educational~our-work/educational-projects,Community~our-work/community-projects,Retail~our-work/retail-projects,Case Studies~case-studies',
+'About':'About Us~about-united-bim-services,Pricing~pricing-cad-drafting-bim-modeling,Our Clients~our-clients,Our Team~our-team,Why Outsource~about-united-bim-services/revit-3d-modeling-bim-outsourcing-services,Delivery Models~delivery-models,Careers~careers,Contact~contact-us',
+'Resources':'Resources~resources,Blogs~blogs,News~news,Brochures~resources/bim-brochures,Checklists~resources/bim-checklists,Infographics~resources/bim-infographics,Downloadable Infographics~resources/bim-downloadable-infographics,Downloadable Blogs~resources/bim-blogs,Videos~resources/bim-videos,Quotes~resources/bimquotes,Art Gallery~resources/bim-art-gallery,Social Buzz~resources/bim-social-buzz'};
+$('map').innerHTML=Object.entries(M).map(([h,l])=>`<div class="card"><b>${h}</b>${l.split(',').map(x=>{const[n,u]=x.split('~');return`<a href="${U+u}/">${n}</a>`}).join('')}</div>`).join('');
+const ST='bim-new-york,bim-services-in-texas,bim-services-massachusetts,chicago-bim-illinois,bim-modeling-coordination-services-florida,bim-services-california,bim-services-nevada,bim-modeling-and-coordination-services-in-arizona,bim-services-virginia,bim-services-in-washington,bim-services-tennessee,bim-services-in-georgia,bim-services-north-carolina,bim-services-pennsylvania,portfolio/bim-modeling-and-coordination-services-in-colorado,kansas-bim,bim-services-in-ohio,bim-services-in-utah,bim-services-in-minnesota,bim-maryland,bim-modeling-coordination-services-michigan,bim-services-oregon,bim-services-connecticut,bim-services-new-jersey,bim-modeling-coordination-services-new-hampshire,bim-modeling-coordination-services-rhode-island,bim-west-virginia,bim-services-south-carolina,bim-indiana,bim-services-iowa,bim-services-washington-dc,bim-services-in-missouri,bim-services-in-wisconsin'.split(',');
+$('us').innerHTML=[...$('us').children].map((e,i)=>`<a href="${U+ST[i]}/">${e.textContent}</a>`).join('');
+// projects drop in one by one
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});document.querySelectorAll('#pj .card').forEach(c=>io.observe(c))}
+
+window.init3D=THREE=>{
+// 3D scene
+try{
+const C3=h=>new THREE.Color().setHex(h,THREE.LinearSRGBColorSpace);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,small=innerWidth<700;
+const R=new THREE.WebGLRenderer({canvas:$('gl'),antialias:!small,alpha:true});
+R.outputColorSpace=THREE.LinearSRGBColorSpace;R.setPixelRatio(Math.min(devicePixelRatio,small?1.3:2));
+const S=new THREE.Scene,C=new THREE.PerspectiveCamera(42,1,.1,200),B=new THREE.Group;S.add(B);
+S.add(new THREE.HemisphereLight(C3(0xffffff),C3(0x8a857a),.75*Math.PI));const sun=new THREE.DirectionalLight(C3(0xfff0d8),.9*Math.PI);sun.position.set(8,14,10);S.add(sun);
+const names=['Wireframe','Structure','Architecture','Mechanical','Electrical','Plumbing','Fire protection'],cols=[0xec2f56,0x64748b,0x8f847c,0xd9731a,0xb8920a,0x15975a,0xd62f2f];
+const G=names.map(()=>[]),vis=names.map(()=>true);let hi=-1;
+function add(s,geo,x,y,z,f,dx=0,dz=0){const m=s?new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:C3(cols[s]),transparent:true,roughness:.5})):new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:C3(cols[0]),transparent:true}));
+m.position.set(x,y,z);m.userData={x,y,z,f,dx,dz};G[s].push(m);B.add(m)}
+const box=(a,b,c)=>new THREE.BoxGeometry(a,b,c),cyl=(r,h)=>new THREE.CylinderGeometry(r,r,h,8);
+for(let f=0;f<6;f++){const y=f*1.3-3.5;
+add(0,box(8,1.3,5),0,y+.65,0,f);add(1,box(8,.14,5),0,y,0,f);
+for(const x of[-3.8,-1.3,1.3,3.8])for(const z of[-2.3,2.3])add(1,box(.18,1.3,.18),x,y+.65,z,f);
+for(let i=0;i<6;i++){const x=-3.33+i*1.33;add(2,box(1.25,1.1,.06),x,y+.65,2.5,f,0,1);add(2,box(1.25,1.1,.06),x,y+.65,-2.5,f,0,-1)}
+for(const d of[-1,1])add(2,box(.08,1.1,4.9),d*4,y+.65,0,f,d);
+// HVAC: trunk ducts, branches, diffusers
+add(3,box(6.6,.26,.5),0,y+1,-.9,f);for(const x of[-2.4,0,2.4]){add(3,box(.3,.18,2),x,y+1,.1,f);add(3,box(.5,.06,.5),x,y+.88,1,f)}
+// cable tray, risers, light fixtures
+add(4,box(7,.06,.35),0,y+.82,.5,f);add(4,box(.14,1.3,.14),-3.2,y+.65,.5,f);for(const x of[-2,0,2])add(4,box(.7,.05,.18),x,y+.76,1.7,f);
+// plumbing supply and drain
+for(const z of[1.3,1.55])add(5,cyl(.07,7).rotateZ(Math.PI/2),0,y+.95,z,f);add(5,cyl(.1,1.3),3.3,y+.65,1.3,f);
+// fire sprinkler main, heads, riser
+add(6,cyl(.05,7).rotateZ(Math.PI/2),0,y+1.12,-1.7,f);for(let x=-3;x<=3;x+=1.5)add(6,cyl(.09,.12),x,y+1.03,-1.7,f);add(6,cyl(.09,1.3),3.5,y+.65,-1.7,f);
+// structural beams and bracing
+for(const z of[-2.3,2.3])add(1,box(7.8,.2,.14),0,y+1.2,z,f);for(const x of[-3.8,3.8])add(1,box(.14,.2,4.6),x,y+1.2,0,f);
+add(1,box(.08,.08,4.75).rotateX(.275),-3.8,y+.65,0,f)}
+// footings, roof parapet, rooftop air handling units
+for(const x of[-3.8,-1.3,1.3,3.8])for(const z of[-2.3,2.3])add(1,box(.7,.25,.7),x,-3.62,z,0);
+add(2,box(8.1,.3,.12),0,4.45,2.5,5);add(2,box(8.1,.3,.12),0,4.45,-2.5,5);
+for(const x of[-2,1.8]){add(3,box(1.6,.6,1.1),x,4.65,0,5);add(3,cyl(.3,.15),x,5.02,0,5)}
+const clash=new THREE.Mesh(new THREE.SphereGeometry(.28,16,16),new THREE.MeshBasicMaterial({color:C3(0xff2d55),wireframe:true}));B.add(clash);
+const pts=new Float32Array((small?300:900)*3).map(()=>(Math.random()-.5)*50),pg=new THREE.BufferGeometry;pg.setAttribute('position',new THREE.BufferAttribute(pts,3));
+const dust=new THREE.Points(pg,new THREE.PointsMaterial({color:C3(cols[0]),size:.06}));S.add(dust);const grid=new THREE.GridHelper(60,40,C3(0xb5afa2),C3(0xd6d1c5));grid.position.y=-3.6;S.add(grid);
+
+const stages=[["Wireframe", "BIM Revit Modeling Services with Quality, Speed, and a Consultative Approach."], ["BIM Structural Services", "Revit Structural Modeling and Detailing."], ["BIM Architectural Services", "2D CAD and Revit 3D Modeling."], ["BIM Coordination Services", "Architectural, Structural, Mechanical, Electrical, Plumbing, Fire Protection, Telecom."], ["End to end BIM Services", "For every project stage."]];
+const st={p:0};let drag=0,down=null,mx=0,my=0,last=-1;
+$('layers').innerHTML=names.slice(1).map((n,i)=>`<button data-i="${i+1}">${n}</button>`).join('');
+$('layers').onclick=e=>{const i=e.target.dataset.i;if(i){vis[i]=!vis[i];e.target.classList.toggle('off')}};
+document.querySelectorAll('[data-s]').forEach(c=>{c.onpointerenter=()=>hi=+c.dataset.s;c.onpointerleave=()=>hi=-1});
+document.querySelectorAll('.card').forEach(c=>{c.onpointermove=e=>{if(calm)return;const r=c.getBoundingClientRect();c.style.transform=`perspective(700px) rotateY(${((e.clientX-r.left)/r.width-.5)*10}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*10}deg)`};c.addEventListener('pointerleave',()=>c.style.transform='')});
+addEventListener('pointerdown',e=>{if(e.target.closest('#journey'))down=e.clientX});
+addEventListener('pointerup',()=>down=null);addEventListener('pointercancel',()=>down=null);
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;if(down!==null){drag+=(e.clientX-down)*.008;down=e.clientX}});
+$('journey').style.touchAction='pan-y';
+gsap.registerPlugin(ScrollTrigger);
+gsap.to(st,{p:1,ease:'none',scrollTrigger:{trigger:'#journey',start:'top top',end:'bottom bottom',scrub:calm?true:1.8}});
+if(!calm&&window.Lenis){const l=new Lenis({duration:1.4});l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+$('pf').addEventListener('click',()=>{document.querySelectorAll('.pj').forEach(c=>c.classList.add('in'));ScrollTrigger.refresh()});
+addEventListener('load',()=>ScrollTrigger.refresh());
+const size=()=>{R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()};size();addEventListener('resize',size);
+const k=(a,b)=>THREE.MathUtils.smoothstep(st.p,a,b);
+gsap.ticker.add(t=>{const p=st.p,n=Math.min(4,p*5|0);if(n!==last){last=n;$('st').textContent=stages[n][0];$('sd').textContent=stages[n][1]}
+const j=$('journey').getBoundingClientRect(),hero=j.top>0,after=j.bottom<innerHeight*.5;
+$('gl').style.opacity=after?(hi<0?.25:.6):1;
+const ex=k(.55,.68)-k(.8,.94);
+const show=[hero?.7:1-k(.75,.9),hero||after?1:k(.12,.3),hero||after?1:k(.35,.5),1,1,1,1];
+G.forEach((g,s)=>g.forEach(m=>{const u=m.userData;m.position.set(u.x+u.dx*ex*2.5,u.y+(u.f-2.5)*ex*1.3,u.z+u.dz*ex*2.5);
+let o=show[s]*(s===2?.35+.55*k(.85,1):1);if(s>2)o=hero||after?.9:k(.45,.6);if(hi>0&&s)o=s===hi?1:.07;
+m.material.opacity=o;m.visible=vis[s]&&o>.02}));
+clash.visible=ex>.4;clash.position.set(2.4,1.5*ex*1.3+.6,-.9);clash.scale.setScalar(calm?1:1+Math.sin(t*5)*.25);
+const ry=.6+p*4+drag+(calm?0:mx*.25+(hero||after?t*.06:0));B.rotation.y+=(ry-B.rotation.y)*(calm?1:.07);
+const d=(small?30:19)+ex*7;C.position.set(0,4+(calm?0:-my*2)+ex*2,d);C.lookAt(hero&&!small?-4:0,0,0);
+if(!calm)dust.rotation.y=t*.01;R.render(S,C)});
+}catch(e){$('gl').remove();$('st').textContent='From wireframe to coordinated model';$('sd').textContent='3D view is not available on this device. All services and projects are listed below.';}
+
+};
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+<script>
+// Swiper driven by vertical scroll: scroll down = cards move left, scroll up = right
+(()=>{const sec=document.getElementById('services'),v=document.getElementById('sv');
+if(!window.Swiper)return;
+const calm=false;
+const box=document.createElement('div');box.className='pinbox';box.append(...sec.childNodes);sec.append(box);sec.classList.add('sw');
+const el=document.createElement('div');el.className='swiper';v.before(el);el.append(v);v.classList.add('swiper-wrapper');
+[...v.children].forEach(c=>c.classList.add('swiper-slide'));
+el.insertAdjacentHTML('afterend','<div class="bar"><span></span><i><s></s></i><span></span></div>');
+const [num,line,all]=el.nextElementSibling.children,total=v.children.length,pad=n=>String(n).padStart(2,'0');
+all.textContent=pad(total);
+const paint=s=>{s.slides.forEach(c=>{const p=Math.max(-2,Math.min(2,c.progress||0)),a=Math.abs(p);
+if(calm)return;c.style.scale=1-a*.09;c.style.opacity=1-a*.25;c.style.translate='0 '+a*22+'px';c.style.rotate=-p*2+'deg'});
+num.textContent=pad(s.activeIndex+1);line.firstElementChild.style.transform=`scaleX(${Math.max(0,Math.min(1,s.progress))})`};
+const sw=new Swiper(el,{slidesPerView:'auto',centeredSlides:true,spaceBetween:24,watchSlidesProgress:true,allowTouchMove:calm,on:{setTranslate:paint,slideChange:paint}});
+paint(sw);
+if(calm)return;
+let dist=0,cur=0;
+const size=()=>{sw.update();dist=(total-1)*Math.min(420,innerHeight*.55);sec.style.height=innerHeight+dist+'px';window.ScrollTrigger&&ScrollTrigger.refresh()};
+const tick=()=>{const t=Math.min(1,Math.max(0,-sec.getBoundingClientRect().top/dist||0));
+if(Math.abs(t-cur)>.0002){cur+=(t-cur)*.12;sw.setProgress(cur,0);sw.updateActiveIndex();sw.updateSlidesClasses();paint(sw)}
+requestAnimationFrame(tick)};
+let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;size()}});
+addEventListener('load',size);size();tick()})();
+</script><script>
+document.getElementById('cf').onsubmit=e=>{e.preventDefault();location.href='mailto:info@united-bim.com?subject=BIM%20Project%20Inquiry&body='+encodeURIComponent([...new FormData(e.target)].map(x=>x.join(': ')).join('\n'))};
+</script><script>
+{const t=document.getElementById('qt'),n=t.children.length,d=document.getElementById('td'),w=document.getElementById('trust'),[prev,next]=document.querySelectorAll('.tn>button');let i=0,hold=false,x=null;
+d.innerHTML=[...t.children].map((_,k)=>`<button aria-label="Testimonial ${k+1}"></button>`).join('');
+const go=k=>{i=(k+n)%n;t.style.transform=`translateX(${-i*100}%)`;[...d.children].forEach((b,j)=>b.classList.toggle('on',i===j))};
+[...d.children].forEach((b,k)=>b.onclick=()=>go(k));prev.onclick=()=>go(i-1);next.onclick=()=>go(i+1);
+w.onmouseenter=()=>hold=true;w.onmouseleave=()=>hold=false;
+t.onpointerdown=e=>x=e.clientX;t.onpointerup=e=>{if(x!==null&&Math.abs(e.clientX-x)>40)go(i+(e.clientX<x?1:-1));x=null};t.style.touchAction='pan-y';
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>hold||go(i+1),5000);go(0);
+const l=document.getElementById('lg'),a=[...l.children],half=Math.ceil(a.length/2);
+l.replaceChildren(...[a.slice(0,half),a.slice(half)].map((g,r)=>{const row=document.createElement('div');row.className='mq'+(r?' rv':'');const copy=g.map(e=>{const c=e.cloneNode();c.alt='';c.setAttribute('aria-hidden','true');return c});g.forEach(e=>e.loading='eager');row.append(...g,...copy);return row}))}
+</script>
+<script>
+{const l=document.getElementById('lg'),im=[...l.querySelectorAll('img')];
+const tick=()=>{requestAnimationFrame(tick);const r=l.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const mid=innerWidth/2;
+const x=im.map(e=>{const b=e.getBoundingClientRect();return Math.abs(b.left+b.width/2-mid)});x.forEach((d,i)=>im[i].classList.toggle('hl',d<94))};tick()}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+/**
+ * The film is driven by scroll progress p (0..1) across the whole track.
+ * Captions fade in at `from` and out at `to`; `jump` is the scroll position
+ * the progress rail sends you to when a scene is clicked.
+ */
+const FILM_SCENES = [
+    {
+        id: 'intro',
+        rail: 'Intro',
+        eyebrow: 'United-BIM · 3D explainer',
+        title: 'The model is the building.',
+        sub: 'Scroll to assemble a building — and watch mechanical, electrical, plumbing and fire protection find their place in one coordinated model.',
+        color: '#7fb0ff',
+        from: -0.06,
+        to: 0.078,
+        jump: 0.0,
+    },
+    {
+        id: 'structure',
+        rail: 'Structure',
+        eyebrow: '01 · Architecture + structure',
+        title: 'Every trade starts with the frame.',
+        sub: 'Columns, slabs and beams set the geometry — and the limits — that mechanical, electrical, plumbing and fire protection must respect.',
+        chips: ['Concrete frame', 'Slab openings', 'Shafts & cores'],
+        color: '#7fa6e0',
+        from: 0.086,
+        to: 0.186,
+        jump: 0.1,
+    },
+    {
+        id: 'mechanical',
+        rail: 'Mechanical',
+        eyebrow: '02 · Mechanical (M)',
+        title: 'Air takes up the most room.',
+        sub: 'Air handlers, supply and return ducts, VAV boxes and diffusers condition every space — and claim the largest share of the ceiling plenum.',
+        chips: ['AHU', 'Supply & return ducts', 'Diffusers'],
+        color: '#38bdf8',
+        from: 0.196,
+        to: 0.318,
+        jump: 0.21,
+    },
+    {
+        id: 'electrical',
+        rail: 'Electrical',
+        eyebrow: '03 · Electrical (E)',
+        title: 'Power rides above everything.',
+        sub: 'Cable trays, conduits, panelboards, switchgear and lighting run the length of the building — and cross every other trade on the way.',
+        chips: ['Cable trays', 'Conduits', 'Panelboards', 'Lighting'],
+        color: '#fbbf24',
+        from: 0.328,
+        to: 0.438,
+        jump: 0.33,
+    },
+    {
+        id: 'plumbing',
+        rail: 'Plumbing',
+        eyebrow: '04 · Plumbing (P)',
+        title: 'Water moves by pressure and gravity.',
+        sub: 'Domestic water mains, sanitary drainage, vent stacks and equipment connections — modeled with the slopes and clearances the field needs.',
+        chips: ['Domestic water', 'Sanitary & vent', 'Water heater'],
+        color: '#2dd4bf',
+        from: 0.448,
+        to: 0.558,
+        jump: 0.45,
+    },
+    {
+        id: 'fire',
+        rail: 'Fire',
+        eyebrow: '05 · Fire protection (FP)',
+        title: 'The system that has to work first.',
+        sub: 'Fire main, riser, fire pump, sprinkler branch lines and heads — plus detection, alarm and rated assemblies — laid out to NFPA standards.',
+        chips: ['Fire main & riser', 'Sprinkler branches', 'Detection & alarm'],
+        color: '#ff5a36',
+        from: 0.568,
+        to: 0.692,
+        jump: 0.57,
+    },
+    {
+        id: 'clash',
+        rail: 'Clash',
+        eyebrow: '06 · Clash detection',
+        title: 'One intersection. A change order in the field.',
+        sub: 'A sprinkler main crosses a supply duct in a 1.1-metre plenum. In Navisworks it is a hard clash — a red pin with a location, a trade and a priority.',
+        chips: ['Hard clash', 'Priority 1', 'Location: grid 6 · plenum'],
+        color: '#ff5a36',
+        from: 0.702,
+        to: 0.808,
+        jump: 0.71,
+    },
+    {
+        id: 'resolve',
+        rail: 'Resolve',
+        eyebrow: '07 · Resolution',
+        title: 'Resolve it in the model, not on site.',
+        sub: 'Fire protection holds its line. The branch duct drops below the main, clearances are re-checked and the clash closes. The field never sees it.',
+        chips: ['Clearance restored', 'Clash closed', 'Model updated'],
+        color: '#22c55e',
+        from: 0.818,
+        to: 0.908,
+        jump: 0.82,
+    },
+    {
+        id: 'coordinated',
+        rail: 'Coordinated',
+        eyebrow: '08 · Coordinated',
+        title: 'Coordinated. Clash-free. Buildable.',
+        sub: 'Architecture, structure, MEP and fire protection — one federated model, ready for shop drawings, fabrication and the field.',
+        chips: ['0 open clashes', 'Fabrication-ready', 'As-built ready'],
+        color: '#7fb0ff',
+        from: 0.918,
+        to: 1.06,
+        jump: 0.94,
+    },
+];
+/** Opacity of a caption window at progress p, with a soft fade at each end. */
+function windowAlpha(p, from, to, fade = 0.022) {
+    if (p <= from || p >= to)
+        return 0;
+    return Math.min(1, (p - from) / fade, (to - p) / fade);
+}
+const clamp01 = (v) => Math.min(1, Math.max(0, v));
+const smoothstep = (t) => t * t * (3 - 2 * t);
+const lerp = (a, b, t) => a + (b - a) * t;
+/** Camera choreography over film progress p. */
+const CAM_KEYS = [
+    { p: 0.0, pos: [30, 27, 39], tgt: [0, 1.5, 0] },
+    { p: 0.09, pos: [26, 21, 35], tgt: [0, 1.8, 0] },
+    { p: 0.2, pos: [24, 17, 31], tgt: [-3, 2.4, -1] },
+    { p: 0.29, pos: [18, 16, 28], tgt: [0, 2.5, 0] },
+    { p: 0.37, pos: [21, 16, 27], tgt: [4, 2.5, 1] },
+    { p: 0.47, pos: [-16, 16, 28], tgt: [-3, 2.5, 2] },
+    { p: 0.57, pos: [16, 17, 30], tgt: [2, 2.5, 0.5] },
+    { p: 0.66, pos: [19, 16, 27], tgt: [6, 2.5, 1.5] },
+    { p: 0.735, pos: [0.5, 9.2, 7.6], tgt: [6, 3.5, 0.8] },
+    { p: 0.84, pos: [1.2, 8.8, 7.0], tgt: [6, 3.55, 0.8] },
+    { p: 0.93, pos: [26, 21, 35], tgt: [0, 1.8, 0] },
+    { p: 1.0, pos: [32, 28, 41], tgt: [0, 1.5, 0] },
+];
+const PORTRAIT_ZOOM = 1.75;
+/* ------------------------------------------------------------------ */
+/* Flow particles along polylines                                      */
+/* ------------------------------------------------------------------ */
+class FlowParticles {
+    constructor(polylines, count, color, size, speed) {
+        this.polylines = polylines.map((pl) => pl.map((p) => new THREE.Vector3(p[0], p[1], p[2])));
+        this.cum = this.polylines.map((pl) => {
+            const c = [0];
+            for (let i = 1; i < pl.length; i++)
+                c.push(c[i - 1] + pl[i].distanceTo(pl[i - 1]));
+            return c;
+        });
+        this.totals = this.cum.map((c) => c[c.length - 1]);
+        this.offsets = new Float32Array(count);
+        this.lineIdx = new Uint16Array(count);
+        for (let i = 0; i < count; i++) {
+            this.offsets[i] = Math.random();
+            this.lineIdx[i] = Math.floor(Math.random() * this.polylines.length);
+        }
+        const geo = new THREE.BufferGeometry();
+        geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(count * 3), 3));
+        this.material = new THREE.PointsMaterial({
+            color,
+            size,
+            transparent: true,
+            opacity: 0,
+            blending: THREE.NormalBlending,
+            depthWrite: false,
+            sizeAttenuation: true,
+        });
+        this.points = new THREE.Points(geo, this.material);
+        this.points.frustumCulled = false;
+        this.speed = speed;
+    }
+    update(t, _dt, active) {
+        this.material.opacity = active * 0.95;
+        this.points.visible = active > 0.01;
+        if (!this.points.visible)
+            return;
+        const attr = this.points.geometry.getAttribute('position');
+        for (let i = 0; i < this.offsets.length; i++) {
+            const pl = this.lineIdx[i];
+            const u = (this.offsets[i] + t * this.speed) % 1;
+            const target = u * this.totals[pl];
+            const c = this.cum[pl];
+            let s = 0;
+            while (s < c.length - 2 && c[s + 1] < target)
+                s++;
+            const segLen = Math.max(1e-5, c[s + 1] - c[s]);
+            const f = (target - c[s]) / segLen;
+            const a = this.polylines[pl][s];
+            const b = this.polylines[pl][s + 1];
+            attr.setXYZ(i, a.x + (b.x - a.x) * f, a.y + (b.y - a.y) * f, a.z + (b.z - a.z) * f);
+        }
+        attr.needsUpdate = true;
+    }
+}
+/* ------------------------------------------------------------------ */
+/* Sprinkler spray                                                     */
+/* ------------------------------------------------------------------ */
+class Spray {
+    constructor(heads, count) {
+        this.heads = heads;
+        this.count = count;
+        this.pos = new Float32Array(count * 3);
+        this.vel = new Float32Array(count * 3);
+        this.life = new Float32Array(count);
+        for (let i = 0; i < count; i++)
+            this.spawn(i, true);
+        const geo = new THREE.BufferGeometry();
+        geo.setAttribute('position', new THREE.BufferAttribute(this.pos, 3));
+        this.material = new THREE.PointsMaterial({
+            color: 0xbfe9ff,
+            size: 0.075,
+            transparent: true,
+            opacity: 0,
+            blending: THREE.NormalBlending,
+            depthWrite: false,
+            sizeAttenuation: true,
+        });
+        this.points = new THREE.Points(geo, this.material);
+        this.points.frustumCulled = false;
+    }
+    spawn(i, randomLife = false) {
+        const h = this.heads[Math.floor(Math.random() * this.heads.length)];
+        this.pos[i * 3] = h[0] + (Math.random() - 0.5) * 0.1;
+        this.pos[i * 3 + 1] = h[1];
+        this.pos[i * 3 + 2] = h[2] + (Math.random() - 0.5) * 0.1;
+        this.vel[i * 3] = (Math.random() - 0.5) * 1.7;
+        this.vel[i * 3 + 1] = -0.5 - Math.random() * 1.1;
+        this.vel[i * 3 + 2] = (Math.random() - 0.5) * 1.7;
+        this.life[i] = randomLife ? Math.random() * 2.2 : 0;
+    }
+    update(dt, active) {
+        this.material.opacity = active * 0.85;
+        this.points.visible = active > 0.01;
+        if (!this.points.visible)
+            return;
+        for (let i = 0; i < this.count; i++) {
+            this.life[i] += dt;
+            this.vel[i * 3 + 1] -= 3.6 * dt;
+            this.pos[i * 3] += this.vel[i * 3] * dt;
+            this.pos[i * 3 + 1] += this.vel[i * 3 + 1] * dt;
+            this.pos[i * 3 + 2] += this.vel[i * 3 + 2] * dt;
+            if (this.pos[i * 3 + 1] < 0.12 || this.life[i] > 2.6)
+                this.spawn(i);
+        }
+        this.points.geometry.getAttribute('position').needsUpdate = true;
+    }
+}
+/* ------------------------------------------------------------------ */
+/* The building                                                        */
+/* ------------------------------------------------------------------ */
+class BuildingScene {
+    constructor(canvas) {
+        this.composer = null;
+        this.bloom = null;
+        this.reveals = [];
+        this.width = 1;
+        this.height = 1;
+        this.useBloom = true;
+        this.mats = {
+            concrete: new THREE.MeshStandardMaterial({ color: 0x1b2d4a, roughness: 0.86, metalness: 0.16, emissive: 0x0a1a33, emissiveIntensity: 0.4 }),
+            concreteDark: new THREE.MeshStandardMaterial({ color: 0x14233c, roughness: 0.9, metalness: 0.14, emissive: 0x081527, emissiveIntensity: 0.35 }),
+            edge: new THREE.LineBasicMaterial({ color: 0x4f7fc4, transparent: true, opacity: 0.3 }),
+            roof: new THREE.MeshStandardMaterial({
+                color: 0x1c3357,
+                roughness: 0.6,
+                metalness: 0.2,
+                transparent: true,
+                opacity: 0.07,
+                depthWrite: false,
+                side: THREE.DoubleSide,
+            }),
+            glass: new THREE.MeshStandardMaterial({
+                color: 0x3b82f6,
+                roughness: 0.1,
+                metalness: 0.2,
+                transparent: true,
+                opacity: 0.07,
+                depthWrite: false,
+                side: THREE.DoubleSide,
+            }),
+            mullion: new THREE.MeshStandardMaterial({ color: 0x16305a, roughness: 0.4, metalness: 0.6, emissive: 0x2f6bd0, emissiveIntensity: 0.55 }),
+            equip: new THREE.MeshStandardMaterial({ color: 0x1a3350, roughness: 0.5, metalness: 0.6, emissive: 0x0d2440, emissiveIntensity: 0.5 }),
+            mech: new THREE.MeshStandardMaterial({ color: 0x0b3a55, roughness: 0.35, metalness: 0.5, emissive: 0x38bdf8, emissiveIntensity: 0.9 }),
+            mechDark: new THREE.MeshStandardMaterial({ color: 0x0a2c42, roughness: 0.45, metalness: 0.55, emissive: 0x1e7fa8, emissiveIntensity: 0.6 }),
+            mechBright: new THREE.MeshStandardMaterial({ color: 0x7dd3fc, roughness: 0.3, metalness: 0.3, emissive: 0x7dd3fc, emissiveIntensity: 1.4 }),
+            elec: new THREE.MeshStandardMaterial({ color: 0x4a3a10, roughness: 0.4, metalness: 0.5, emissive: 0xfbbf24, emissiveIntensity: 0.95 }),
+            elecDark: new THREE.MeshStandardMaterial({ color: 0x33290d, roughness: 0.5, metalness: 0.5, emissive: 0xb07d0a, emissiveIntensity: 0.55 }),
+            plumb: new THREE.MeshStandardMaterial({ color: 0x0b3f3c, roughness: 0.35, metalness: 0.5, emissive: 0x2dd4bf, emissiveIntensity: 0.95 }),
+            plumbDark: new THREE.MeshStandardMaterial({ color: 0x0a2f2e, roughness: 0.45, metalness: 0.5, emissive: 0x14857a, emissiveIntensity: 0.6 }),
+            plumbBright: new THREE.MeshStandardMaterial({ color: 0x5eead4, roughness: 0.3, metalness: 0.3, emissive: 0x5eead4, emissiveIntensity: 1.25 }),
+            fire: new THREE.MeshStandardMaterial({ color: 0x4a140c, roughness: 0.35, metalness: 0.5, emissive: 0xff5a36, emissiveIntensity: 1.05 }),
+            fireDark: new THREE.MeshStandardMaterial({ color: 0x3a100b, roughness: 0.45, metalness: 0.5, emissive: 0xc23a1e, emissiveIntensity: 0.65 }),
+            fireBright: new THREE.MeshStandardMaterial({ color: 0xffb199, roughness: 0.3, metalness: 0.3, emissive: 0xff8a66, emissiveIntensity: 1.7 }),
+            light: new THREE.MeshStandardMaterial({ color: 0xfff3d6, roughness: 0.4, metalness: 0.1, emissive: 0xffe2a8, emissiveIntensity: 0.5 }),
+            detector: new THREE.MeshStandardMaterial({ color: 0x3a2a28, roughness: 0.5, metalness: 0.3, emissive: 0xffd6cc, emissiveIntensity: 0.8 }),
+            strobe: new THREE.MeshStandardMaterial({ color: 0x3a2a1a, roughness: 0.5, metalness: 0.3, emissive: 0xfff1c9, emissiveIntensity: 0.6 }),
+            screen: new THREE.MeshStandardMaterial({ color: 0x0c1c33, roughness: 0.3, metalness: 0.2, emissive: 0xffb199, emissiveIntensity: 1.1 }),
+            rated: new THREE.MeshStandardMaterial({ color: 0x3a1510, roughness: 0.5, metalness: 0.3, emissive: 0xff5a36, emissiveIntensity: 0.85 }),
+        };
+        this.fan = null;
+        this.clashBranch = null;
+        this.clashGroup = null;
+        this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: 'high-performance' });
+        this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        this.renderer.toneMappingExposure = 1.05;
+        this.renderer.outputColorSpace = THREE.SRGBColorSpace;
+        this.scene = new THREE.Scene();
+        this.scene.background = new THREE.Color(0xeef3f8);
+        this.scene.fog = new THREE.Fog(0xeef3f8, 62, 175);
+        this.camera = new THREE.PerspectiveCamera(32, 1, 0.1, 400);
+        this.groups = {
+            structure: new THREE.Group(),
+            mechanical: new THREE.Group(),
+            electrical: new THREE.Group(),
+            plumbing: new THREE.Group(),
+            fire: new THREE.Group(),
+            clash: new THREE.Group(),
+            fx: new THREE.Group(),
+        };
+        Object.values(this.groups).forEach((g) => this.scene.add(g));
+        this.buildEnvironment();
+        this.buildStructure();
+        this.buildMechanical();
+        this.buildElectrical();
+        this.buildPlumbing();
+        this.buildFire();
+        this.buildClashMarker();
+        this.buildFx();
+        this.resize();
+        this.useBloom = false;
+        if (this.useBloom) {
+            this.composer = new EffectComposer(this.renderer);
+            this.composer.addPass(new RenderPass(this.scene, this.camera));
+            this.bloom = new UnrealBloomPass(new THREE.Vector2(this.width, this.height), 0.4, 0.5, 0.78);
+            this.composer.addPass(this.bloom);
+            this.composer.addPass(new OutputPass());
+        }
+    }
+    /* ---------------------------------------------------------------- */
+    /* helpers                                                           */
+    /* ---------------------------------------------------------------- */
+    reveal(obj, start, end, axes = ['x', 'y', 'z'], mode = 'scale', total) {
+        this.reveals.push({ obj, start, end, axes, baseScale: obj.scale.clone(), mode, total });
+    }
+    box(parent, w, h, d, mat, x, y, z) {
+        const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+        m.position.set(x, y, z);
+        parent.add(m);
+        return m;
+    }
+    /** Box that grows along its run axis from `from` (bottom / start corner). */
+    runBox(parent, axis, from, length, height, width, mat, start, end) {
+        let geo;
+        if (axis === 'x') {
+            geo = new THREE.BoxGeometry(length, height, width);
+            geo.translate(length / 2, 0, 0);
+        }
+        else if (axis === 'y') {
+            geo = new THREE.BoxGeometry(width, length, height);
+            geo.translate(0, length / 2, 0);
+        }
+        else {
+            geo = new THREE.BoxGeometry(width, height, length);
+            geo.translate(0, 0, length / 2);
+        }
+        const m = new THREE.Mesh(geo, mat);
+        m.position.set(...from);
+        parent.add(m);
+        this.reveal(m, start, end, [axis]);
+        return m;
+    }
+    /** Cylinder that grows along its run axis from `from`. */
+    runPipe(parent, axis, from, length, radius, mat, start, end, seg = 10) {
+        const geo = new THREE.CylinderGeometry(radius, radius, length, seg);
+        if (axis === 'x') {
+            geo.rotateZ(-Math.PI / 2);
+            geo.translate(length / 2, 0, 0);
+        }
+        else if (axis === 'z') {
+            geo.rotateX(Math.PI / 2);
+            geo.translate(0, 0, length / 2);
+        }
+        else {
+            geo.translate(0, length / 2, 0);
+        }
+        const m = new THREE.Mesh(geo, mat);
+        m.position.set(...from);
+        parent.add(m);
+        this.reveal(m, start, end, [axis]);
+        return m;
+    }
+    pipeBetween(parent, a, b, radius, mat, start, end) {
+        const va = new THREE.Vector3(...a);
+        const vb = new THREE.Vector3(...b);
+        const dir = vb.clone().sub(va);
+        const len = dir.length();
+        const geo = new THREE.CylinderGeometry(radius, radius, len, 10);
+        geo.translate(0, len / 2, 0);
+        const m = new THREE.Mesh(geo, mat);
+        m.position.copy(va);
+        m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());
+        parent.add(m);
+        this.reveal(m, start, end, ['y']);
+        return m;
+    }
+    ladderTray(parent, from, length, width, axis, mat, start, end) {
+        const g = new THREE.Group();
+        g.position.set(...from);
+        if (axis === 'z')
+            g.rotation.y = -Math.PI / 2;
+        const railGeo = new THREE.BoxGeometry(length, 0.09, 0.05);
+        railGeo.translate(length / 2, 0, 0);
+        const r1 = new THREE.Mesh(railGeo, mat);
+        r1.position.z = width / 2;
+        const r2 = new THREE.Mesh(railGeo.clone(), mat);
+        r2.position.z = -width / 2;
+        g.add(r1, r2);
+        const bottomGeo = new THREE.BoxGeometry(length, 0.025, width);
+        bottomGeo.translate(length / 2, 0, 0);
+        const bottom = new THREE.Mesh(bottomGeo, mat);
+        bottom.position.y = -0.055;
+        g.add(bottom);
+        const rungCount = Math.max(2, Math.floor(length / 0.65));
+        const rungs = new THREE.InstancedMesh(new THREE.BoxGeometry(0.055, 0.05, width), mat, rungCount);
+        const mtx = new THREE.Matrix4();
+        for (let i = 0; i < rungCount; i++) {
+            mtx.makeTranslation(0.3 + i * 0.65, 0, 0);
+            rungs.setMatrixAt(i, mtx);
+        }
+        rungs.instanceMatrix.needsUpdate = true;
+        g.add(rungs);
+        parent.add(g);
+        this.reveal(g, start, end, ['x']);
+        return g;
+    }
+    /* ---------------------------------------------------------------- */
+    /* environment                                                       */
+    /* ---------------------------------------------------------------- */
+    buildEnvironment() {
+        this.scene.add(new THREE.HemisphereLight(0x8fb8ff, 0xeef3f8, 0.9));
+        const key = new THREE.DirectionalLight(0xffffff, 1.7);
+        key.position.set(16, 26, 20);
+        this.scene.add(key);
+        const rim = new THREE.DirectionalLight(0x3b82f6, 1.1);
+        rim.position.set(-20, 12, -14);
+        this.scene.add(rim);
+        const fill = new THREE.PointLight(0x38bdf8, 90, 46, 2);
+        fill.position.set(0, 6, 3);
+        this.scene.add(fill);
+        const warm = new THREE.PointLight(0xff7a45, 40, 30, 2);
+        warm.position.set(8, 3, 2);
+        this.scene.add(warm);
+        // ground glow disc
+        const disc = new THREE.Mesh(new THREE.CircleGeometry(34, 64), new THREE.MeshBasicMaterial({ color: 0x0a1d38, transparent: true, opacity: 0.6, depthWrite: false }));
+        disc.rotation.x = -Math.PI / 2;
+        disc.position.y = -0.36;
+        this.scene.add(disc);
+        const grid = new THREE.GridHelper(140, 70, 0x1d4a85, 0x0c2038);
+        grid.position.y = -0.35;
+        const gm = grid.material;
+        gm.transparent = true;
+        gm.opacity = 0.55;
+        this.scene.add(grid);
+        // blueprint footprint outline
+        const outline = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints([
+            new THREE.Vector3(-14.8, -0.32, -8.8),
+            new THREE.Vector3(14.8, -0.32, -8.8),
+            new THREE.Vector3(14.8, -0.32, 8.8),
+            new THREE.Vector3(-14.8, -0.32, 8.8),
+        ]), new THREE.LineBasicMaterial({ color: 0x3b82f6, transparent: true, opacity: 0.55 }));
+        this.scene.add(outline);
+    }
+    /* ---------------------------------------------------------------- */
+    /* structure                                                         */
+    /* ---------------------------------------------------------------- */
+    buildStructure() {
+        const g = this.groups.structure;
+        // floor slab
+        const floor = this.box(g, 29.2, 0.3, 17.2, this.mats.concrete, 0, -0.15, 0);
+        this.reveal(floor, 0.004, 0.045, ['x', 'z']);
+        // roof slab (transparent so the plenum reads from above)
+        const roofGeo = new THREE.BoxGeometry(29.2, 0.24, 17.2);
+        const roof = new THREE.Mesh(roofGeo, this.mats.roof);
+        roof.position.set(0, 4.32, 0);
+        roof.renderOrder = 6;
+        g.add(roof);
+        this.reveal(roof, 0.06, 0.1, ['x', 'z']);
+        const roofEdges = new THREE.LineSegments(new THREE.EdgesGeometry(roofGeo), this.mats.edge);
+        roofEdges.position.copy(roof.position);
+        g.add(roofEdges);
+        this.reveal(roofEdges, 0.06, 0.1, ['x', 'z']);
+        // columns
+        const colGeo = new THREE.BoxGeometry(0.55, 4.2, 0.55);
+        colGeo.translate(0, 2.1, 0);
+        for (const x of [-14, -7, 0, 7, 14]) {
+            for (const z of [-8, 0, 8]) {
+                const col = new THREE.Mesh(colGeo, this.mats.concrete);
+                col.position.set(x, 0, z);
+                g.add(col);
+                const delay = ((Math.abs(x) / 14 + Math.abs(z) / 8) / 2) * 0.022;
+                this.reveal(col, 0.008 + delay, 0.05 + delay, ['y']);
+            }
+        }
+        // beams along X
+        for (const z of [-8, 0, 8]) {
+            this.runBox(g, 'x', [-14.3, 3.9, z], 28.6, 0.38, 0.4, this.mats.concreteDark, 0.04, 0.075);
+        }
+        // beams along Z
+        for (const x of [-14, -7, 0, 7, 14]) {
+            this.runBox(g, 'z', [x, 3.9, -8.2], 16.4, 0.38, 0.4, this.mats.concreteDark, 0.048, 0.082);
+        }
+        // stair core walls
+        this.runBox(g, 'x', [-12.8, 0, -2.2], 3.0, 4.2, 0.22, this.mats.concrete, 0.05, 0.082);
+        this.runBox(g, 'x', [-12.8, 0, 0.4], 3.0, 4.2, 0.22, this.mats.concrete, 0.052, 0.084);
+        this.runBox(g, 'z', [-9.8, 0, -2.2], 2.6, 4.2, 0.22, this.mats.concrete, 0.054, 0.086);
+        // electrical room walls
+        this.runBox(g, 'x', [7.2, 0, -5.4], 4.0, 3.2, 0.2, this.mats.concrete, 0.056, 0.088);
+        this.runBox(g, 'z', [7.2, 0, -7.9], 2.5, 3.2, 0.2, this.mats.concrete, 0.058, 0.09);
+        this.runBox(g, 'z', [11.2, 0, -7.9], 2.5, 3.2, 0.2, this.mats.concrete, 0.06, 0.092);
+        // curtain wall mullions
+        const mullGeo = new THREE.BoxGeometry(0.08, 4.2, 0.12);
+        mullGeo.translate(0, 2.1, 0);
+        for (let x = -14; x <= 14.001; x += 2) {
+            const m = new THREE.Mesh(mullGeo, this.mats.mullion);
+            m.position.set(x, 0, 8.06);
+            g.add(m);
+            this.reveal(m, 0.058 + ((x + 14) / 28) * 0.016, 0.088 + ((x + 14) / 28) * 0.016, ['y']);
+        }
+        const transom = this.box(g, 28.2, 0.08, 0.12, this.mats.mullion, 0, 2.1, 8.06);
+        this.reveal(transom, 0.07, 0.098, ['x']);
+        // glass
+        const glass = new THREE.Mesh(new THREE.PlaneGeometry(28.4, 4.2), this.mats.glass);
+        glass.position.set(0, 2.1, 8.08);
+        glass.renderOrder = 3;
+        g.add(glass);
+        this.reveal(glass, 0.07, 0.1, ['x']);
+    }
+    /* ---------------------------------------------------------------- */
+    /* mechanical                                                        */
+    /* ---------------------------------------------------------------- */
+    buildMechanical() {
+        const g = this.groups.mechanical;
+        const M = this.mats;
+        // --- AHU ---------------------------------------------------------
+        const ahu = new THREE.Group();
+        ahu.position.set(-10.9, 0.06, -5.0);
+        this.box(ahu, 3.4, 2.0, 2.0, M.equip, 0, 1.0, 0);
+        for (let i = 0; i < 3; i++) {
+            this.box(ahu, 0.82, 1.55, 0.06, M.mechDark, -1.05 + i * 0.98, 1.0, 1.02);
+        }
+        // fan on the front face
+        const fan = new THREE.Group();
+        fan.position.set(1.05, 1.0, 1.07);
+        const ring = new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.055, 10, 32), M.mech);
+        fan.add(ring);
+        const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.14, 12), M.mechBright);
+        hub.rotation.x = Math.PI / 2;
+        fan.add(hub);
+        for (let i = 0; i < 5; i++) {
+            const holder = new THREE.Group();
+            holder.rotation.z = (i / 5) * Math.PI * 2;
+            const blade = new THREE.Mesh(new THREE.BoxGeometry(0.13, 0.4, 0.03), M.mechBright);
+            blade.position.set(0, 0.24, 0);
+            blade.rotation.z = 0.55;
+            holder.add(blade);
+            fan.add(holder);
+        }
+        ahu.add(fan);
+        this.fan = fan;
+        g.add(ahu);
+        this.reveal(ahu, 0.195, 0.222, ['y']);
+        // --- supply ductwork --------------------------------------------
+        this.runBox(g, 'y', [-10.35, 2.06, -5.38], 1.25, 0.75, 0.9, M.mech, 0.214, 0.234);
+        this.runBox(g, 'x', [-9.9, 3.275, -5.5], 22.6, 0.55, 1.0, M.mech, 0.22, 0.252);
+        // static branches
+        let bi = 0;
+        for (const x of [-6, -2, 2, 10]) {
+            this.runBox(g, 'z', [x - 0.325, 3.29, -5.0], 11.6, 0.42, 0.65, M.mech, 0.245 + bi * 0.006, 0.278 + bi * 0.006);
+            // VAV box at the branch start
+            const vav = this.box(g, 0.85, 0.5, 0.7, M.mechDark, x, 3.3, -4.2);
+            this.reveal(vav, 0.258 + bi * 0.006, 0.282 + bi * 0.006, ['y']);
+            // diffusers
+            for (const z of [-2.6, 1.2, 4.8]) {
+                const neck = this.box(g, 0.36, 0.3, 0.36, M.mechDark, x, 3.86, z);
+                const diff = this.box(g, 0.9, 0.07, 0.9, M.mechBright, x, 4.04, z);
+                this.reveal(neck, 0.268 + bi * 0.005, 0.288 + bi * 0.005, ['y']);
+                this.reveal(diff, 0.27 + bi * 0.005, 0.292 + bi * 0.005, ['y']);
+            }
+            bi++;
+        }
+        // return main + grilles
+        this.runBox(g, 'x', [-8.2, 3.28, -6.9], 17.5, 0.45, 0.8, M.mechDark, 0.25, 0.278);
+        for (const x of [-6, 0, 6]) {
+            const grille = this.box(g, 0.9, 0.07, 0.6, M.mechBright, x, 4.04, -6.5);
+            this.reveal(grille, 0.272, 0.292, ['y']);
+        }
+        // chilled water pipes
+        this.runPipe(g, 'x', [-9.4, 3.05, -5.95], 15.5, 0.05, M.mechDark, 0.255, 0.284);
+        this.runPipe(g, 'x', [-9.4, 3.05, -5.75], 15.5, 0.05, M.mechDark, 0.258, 0.287);
+        // --- clash branch (lifts/lowers during resolution) ---------------
+        const cb = new THREE.Group();
+        cb.position.set(6, 3.5, -5.0);
+        const cbGeo = new THREE.BoxGeometry(0.65, 0.42, 11.6);
+        cbGeo.translate(0, 0, 5.8);
+        const cbMesh = new THREE.Mesh(cbGeo, M.mech);
+        cb.add(cbMesh);
+        g.add(cb);
+        this.clashBranch = cb;
+        this.reveal(cb, 0.24, 0.276, ['z']);
+        // mechanical flow particles
+        this.mechFlow = new FlowParticles([
+            [[-9.6, 3.55, -5.0], [12.7, 3.55, -5.0]],
+            [[-6, 3.5, -5.0], [-6, 3.5, 6.6]],
+            [[-2, 3.5, -5.0], [-2, 3.5, 6.6]],
+            [[2, 3.5, -5.0], [2, 3.5, 6.6]],
+            [[6, 3.5, -5.0], [6, 3.5, 6.6]],
+            [[10, 3.5, -5.0], [10, 3.5, 6.6]],
+        ], 70, 0x7dd3fc, 0.12, 0.14);
+        this.groups.fx.add(this.mechFlow.points);
+    }
+    /* ---------------------------------------------------------------- */
+    /* electrical                                                        */
+    /* ---------------------------------------------------------------- */
+    buildElectrical() {
+        const g = this.groups.electrical;
+        const M = this.mats;
+        this.ladderTray(g, [-13, 3.94, 1.7], 25.8, 0.6, 'x', M.elec, 0.33, 0.366);
+        this.ladderTray(g, [-13, 3.94, 2.5], 25.8, 0.45, 'x', M.elecDark, 0.338, 0.372);
+        this.ladderTray(g, [9.5, 3.92, 1.7], 5.1, 0.5, 'z', M.elec, 0.36, 0.386);
+        this.ladderTray(g, [-8.5, 3.92, 2.5], 4.3, 0.45, 'z', M.elecDark, 0.364, 0.39);
+        // conduits
+        for (let i = 0; i < 4; i++) {
+            this.runPipe(g, 'x', [-13, 3.96, -2.4 + i * 0.15], 26, 0.045, M.elec, 0.348 + i * 0.004, 0.384 + i * 0.004, 8);
+        }
+        this.runPipe(g, 'z', [-11.6, 3.96, -2.4], 9.2, 0.045, M.elec, 0.36, 0.39, 8);
+        this.runPipe(g, 'z', [-11.45, 3.96, -2.4], 9.2, 0.045, M.elec, 0.362, 0.392, 8);
+        // panelboards on the back wall
+        for (const x of [-2.5, 3.5]) {
+            const p = this.box(g, 0.9, 1.2, 0.22, M.equip, x, 1.7, -7.72);
+            const face = this.box(g, 0.7, 0.9, 0.04, M.elec, x, 1.7, -7.59);
+            this.reveal(p, 0.352, 0.38, ['y']);
+            this.reveal(face, 0.356, 0.384, ['y']);
+        }
+        // switchgear inside the electrical room
+        const sg = this.box(g, 2.6, 2.0, 0.9, M.equip, 9.2, 1.05, -6.7);
+        this.reveal(sg, 0.35, 0.38, ['y']);
+        for (let i = 0; i < 5; i++) {
+            const door = this.box(g, 0.06, 1.7, 0.04, M.elec, 8.2 + i * 0.5, 1.05, -6.24);
+            this.reveal(door, 0.356 + i * 0.003, 0.384 + i * 0.003, ['y']);
+        }
+        // light fixtures
+        let li = 0;
+        for (const x of [-9, -3, 3, 9]) {
+            for (const z of [-2.6, 0.8, 4.0]) {
+                const f = this.box(g, 1.5, 0.05, 0.32, M.light, x, 4.1, z);
+                this.reveal(f, 0.36 + li * 0.002, 0.39 + li * 0.002, ['x']);
+                li++;
+            }
+        }
+        // busway riser
+        this.runBox(g, 'y', [12.45, 0, -6.95], 4.2, 0.25, 0.35, M.elec, 0.37, 0.396);
+        this.elecFlow = new FlowParticles([
+            [[-13, 3.98, 1.7], [12.8, 3.98, 1.7]],
+            [[-13, 3.98, 2.5], [12.8, 3.98, 2.5]],
+            [[9.5, 3.96, 1.7], [9.5, 3.96, 6.8]],
+            [[-13, 3.99, -2.2], [13, 3.99, -2.2]],
+        ], 55, 0xffd166, 0.1, 0.2);
+        this.groups.fx.add(this.elecFlow.points);
+    }
+    /* ---------------------------------------------------------------- */
+    /* plumbing                                                          */
+    /* ---------------------------------------------------------------- */
+    buildPlumbing() {
+        const g = this.groups.plumbing;
+        const M = this.mats;
+        // water heater
+        const wh = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.55, 1.9, 20), M.plumbDark);
+        wh.position.set(-12.6, 0.95, 4.4);
+        g.add(wh);
+        this.reveal(wh, 0.448, 0.474, ['y']);
+        const whTop = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 0.14, 12), M.plumb);
+        whTop.position.set(-12.6, 1.97, 4.4);
+        g.add(whTop);
+        this.reveal(whTop, 0.458, 0.478, ['y']);
+        this.runPipe(g, 'y', [-12.6, 1.9, 4.5], 1.88, 0.07, M.plumb, 0.46, 0.482);
+        // mains
+        this.runPipe(g, 'x', [-12.4, 3.78, 4.5], 25.0, 0.085, M.plumb, 0.452, 0.484);
+        this.runPipe(g, 'x', [-12.4, 3.78, 4.86], 22.4, 0.07, M.plumbBright, 0.456, 0.488);
+        // branches, drops and sinks
+        let pi = 0;
+        for (const x of [-8, -4, 0, 4, 8, 11]) {
+            this.runPipe(g, 'z', [x, 3.78, 4.5], 2.4, 0.05, M.plumb, 0.468 + pi * 0.004, 0.494 + pi * 0.004);
+            this.runPipe(g, 'y', [x, 1.0, 6.9], 2.78, 0.05, M.plumb, 0.474 + pi * 0.004, 0.498 + pi * 0.004);
+            const counter = this.box(g, 1.3, 0.12, 0.55, M.equip, x, 0.92, 6.9);
+            const basin = this.box(g, 0.7, 0.08, 0.4, M.plumbBright, x, 0.99, 6.9);
+            const faucet = this.box(g, 0.06, 0.26, 0.06, M.plumb, x, 1.1, 7.1);
+            this.reveal(counter, 0.474 + pi * 0.004, 0.496 + pi * 0.004, ['x']);
+            this.reveal(basin, 0.478 + pi * 0.004, 0.5 + pi * 0.004, ['y']);
+            this.reveal(faucet, 0.48 + pi * 0.004, 0.502 + pi * 0.004, ['y']);
+            pi++;
+        }
+        // sanitary drain (sloped) + vent stack
+        this.pipeBetween(g, [11.6, 3.25, 3.4], [-11.8, 2.72, 3.4], 0.13, M.plumbDark, 0.462, 0.498);
+        this.runPipe(g, 'y', [-11.8, 0, 3.4], 4.55, 0.075, M.plumbDark, 0.474, 0.5);
+        for (const x of [-8, 0, 8]) {
+            this.runPipe(g, 'z', [x, 3.02, 3.4], 3.5, 0.07, M.plumbDark, 0.482, 0.506);
+            this.runPipe(g, 'y', [x, 1.0, 6.9], 2.0, 0.06, M.plumbDark, 0.486, 0.508);
+        }
+        this.plumbFlow = new FlowParticles([
+            [[-12.4, 3.78, 4.5], [12.6, 3.78, 4.5]],
+            [[-12.4, 3.78, 4.86], [10, 3.78, 4.86]],
+            [[11.6, 3.25, 3.4], [-11.8, 2.72, 3.4]],
+            [[-8, 3.78, 4.5], [-8, 3.78, 6.9]],
+            [[4, 3.78, 4.5], [4, 3.78, 6.9]],
+        ], 48, 0x5eead4, 0.1, 0.17);
+        this.groups.fx.add(this.plumbFlow.points);
+    }
+    /* ---------------------------------------------------------------- */
+    /* fire protection                                                   */
+    /* ---------------------------------------------------------------- */
+    buildFire() {
+        const g = this.groups.fire;
+        const M = this.mats;
+        // incoming main + fire pump + riser
+        this.runPipe(g, 'x', [-14.4, 1.05, 0.8], 2.2, 0.16, M.fire, 0.57, 0.59, 12);
+        const pump = new THREE.Group();
+        pump.position.set(-11.2, 0.05, 0.8);
+        this.box(pump, 2.2, 0.2, 1.2, M.equip, 0, 0.1, 0);
+        const pumpBody = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.8, 16), M.fire);
+        pumpBody.rotation.z = Math.PI / 2;
+        pumpBody.position.set(-0.3, 0.62, 0);
+        pump.add(pumpBody);
+        const motor = new THREE.Mesh(new THREE.CylinderGeometry(0.27, 0.27, 0.75, 16), M.fireDark);
+        motor.rotation.z = Math.PI / 2;
+        motor.position.set(0.55, 0.62, 0);
+        pump.add(motor);
+        const jockey = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 0.5, 12), M.fireBright);
+        jockey.rotation.z = Math.PI / 2;
+        jockey.position.set(0.1, 0.95, 0.42);
+        pump.add(jockey);
+        g.add(pump);
+        this.reveal(pump, 0.575, 0.6, ['y']);
+        this.runPipe(g, 'y', [-11.2, 0.9, 0.8], 2.72, 0.14, M.fire, 0.586, 0.606, 12);
+        this.runPipe(g, 'x', [-11.2, 3.62, 0.8], 24.1, 0.14, M.fire, 0.596, 0.63, 12);
+        // branch lines (front and back)
+        let fi = 0;
+        for (const x of [-8, -4, 0, 4, 8, 11.5]) {
+            this.runPipe(g, 'z', [x, 3.62, 0.8], 6.0, 0.055, M.fire, 0.61 + fi * 0.004, 0.638 + fi * 0.004, 8);
+            this.runPipe(g, 'z', [x, 3.62, -6.4], 7.2, 0.055, M.fire, 0.614 + fi * 0.004, 0.642 + fi * 0.004, 8);
+            fi++;
+        }
+        // sprinkler heads (instanced: stems + deflectors)
+        const headPositions = [];
+        for (const x of [-8, -4, 0, 4, 8, 11.5]) {
+            for (const z of [-5.2, -2.8, 1.6, 3.8, 5.8])
+                headPositions.push([x, z]);
+        }
+        const stems = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.035, 0.035, 0.16, 6), M.fireBright, headPositions.length);
+        const deflectors = new THREE.InstancedMesh(new THREE.ConeGeometry(0.1, 0.09, 8), M.fireBright, headPositions.length);
+        const mtx = new THREE.Matrix4();
+        headPositions.forEach(([x, z], i) => {
+            mtx.makeTranslation(x, 3.52, z);
+            stems.setMatrixAt(i, mtx);
+            mtx.makeTranslation(x, 3.42, z);
+            deflectors.setMatrixAt(i, mtx);
+        });
+        stems.instanceMatrix.needsUpdate = true;
+        deflectors.instanceMatrix.needsUpdate = true;
+        stems.count = 0;
+        deflectors.count = 0;
+        g.add(stems, deflectors);
+        this.reveal(stems, 0.62, 0.658, ['x'], 'count', headPositions.length);
+        this.reveal(deflectors, 0.62, 0.658, ['x'], 'count', headPositions.length);
+        // standpipe
+        this.runPipe(g, 'y', [12.9, 0, -6.9], 4.5, 0.09, M.fire, 0.62, 0.642, 10);
+        const valve = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.035, 8, 20), M.fireBright);
+        valve.position.set(12.9, 1.3, -6.72);
+        g.add(valve);
+        this.reveal(valve, 0.635, 0.655, ['x']);
+        // FACP
+        const facp = this.box(g, 0.85, 1.15, 0.22, M.fireDark, 0.8, 1.7, -7.72);
+        const screen = this.box(g, 0.5, 0.3, 0.04, M.screen, 0.8, 1.95, -7.59);
+        const beacon = new THREE.Mesh(new THREE.SphereGeometry(0.07, 10, 10), M.fireBright);
+        beacon.position.set(0.8, 2.34, -7.62);
+        g.add(beacon);
+        this.reveal(facp, 0.628, 0.65, ['y']);
+        this.reveal(screen, 0.632, 0.654, ['y']);
+        this.reveal(beacon, 0.636, 0.656, ['y']);
+        // smoke detectors
+        const detPositions = [
+            [-10, -4],
+            [-4, 0],
+            [2, -3],
+            [8, 2],
+            [-6, 4.5],
+            [3, 4.5],
+            [11, -2],
+            [-11, 5.5],
+        ];
+        detPositions.forEach(([x, z], i) => {
+            const det = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.17, 0.05, 16), M.detector);
+            det.position.set(x, 4.1, z);
+            g.add(det);
+            this.reveal(det, 0.632 + i * 0.003, 0.654 + i * 0.003, ['y']);
+        });
+        // pull stations
+        for (const x of [-7, 0, 7]) {
+            const ps = this.box(g, 0.16, 0.24, 0.08, M.fire, x, 1.35, 7.72);
+            this.reveal(ps, 0.64, 0.662, ['y']);
+        }
+        // horn / strobes on the back wall
+        for (const x of [-10, -3, 4, 11]) {
+            const hs = this.box(g, 0.22, 0.16, 0.08, M.strobe, x, 3.1, -7.86);
+            this.reveal(hs, 0.644, 0.666, ['y']);
+        }
+        // fire dampers at rated wall penetrations
+        this.box(g, 0.14, 0.75, 1.1, M.fireBright, 7.2, 3.55, -5.0);
+        this.box(g, 0.14, 0.65, 0.95, M.fireBright, 7.2, 3.5, -6.5);
+        const dampers = g.children.slice(-2);
+        dampers.forEach((d) => this.reveal(d, 0.65, 0.672, ['y']));
+        // fire-rated wall strips (light up with fire protection)
+        this.runBox(g, 'x', [-12.8, 4.2, -2.2], 3.0, 0.06, 0.26, M.rated, 0.652, 0.676);
+        this.runBox(g, 'x', [-12.8, 4.2, 0.4], 3.0, 0.06, 0.26, M.rated, 0.654, 0.678);
+        this.runBox(g, 'z', [-9.8, 4.2, -2.2], 2.6, 0.06, 0.26, M.rated, 0.656, 0.68);
+        this.runBox(g, 'x', [7.2, 3.2, -5.4], 4.0, 0.06, 0.24, M.rated, 0.658, 0.682);
+        this.runBox(g, 'z', [7.2, 3.2, -7.9], 2.5, 0.06, 0.24, M.rated, 0.66, 0.684);
+        this.runBox(g, 'z', [11.2, 3.2, -7.9], 2.5, 0.06, 0.24, M.rated, 0.662, 0.686);
+        this.fireFlow = new FlowParticles([
+            [[-11.2, 3.62, 0.8], [12.9, 3.62, 0.8]],
+            [[-8, 3.62, 0.8], [-8, 3.62, 6.8]],
+            [[0, 3.62, 0.8], [0, 3.62, 6.8]],
+            [[8, 3.62, 0.8], [8, 3.62, 6.8]],
+            [[-4, 3.62, 0.8], [-4, 3.62, -6.4]],
+        ], 60, 0xff8a6a, 0.11, 0.22);
+        this.groups.fx.add(this.fireFlow.points);
+        // spray from sprinkler heads
+        this.spray = new Spray([
+            [-8, 3.36, 1.6],
+            [0, 3.36, 1.6],
+            [8, 3.36, 1.6],
+            [-4, 3.36, 3.8],
+            [4, 3.36, 3.8],
+        ], 260);
+        this.groups.fx.add(this.spray.points);
+    }
+    /* ---------------------------------------------------------------- */
+    /* clash marker                                                      */
+    /* ---------------------------------------------------------------- */
+    buildClashMarker() {
+        const g = this.groups.clash;
+        g.position.set(6, 3.58, 0.8);
+        this.clashBoxMat = new THREE.MeshBasicMaterial({ color: 0xff3b30, wireframe: true, transparent: true, opacity: 0, depthWrite: false });
+        const box = new THREE.Mesh(new THREE.BoxGeometry(1.9, 1.25, 1.9), this.clashBoxMat);
+        g.add(box);
+        this.clashCoreMat = new THREE.MeshBasicMaterial({ color: 0xff3b30, transparent: true, opacity: 0, blending: THREE.NormalBlending, depthWrite: false });
+        const core = new THREE.Mesh(new THREE.SphereGeometry(0.26, 16, 16), this.clashCoreMat);
+        g.add(core);
+        this.clashRingMat = new THREE.MeshBasicMaterial({ color: 0xff3b30, transparent: true, opacity: 0, blending: THREE.NormalBlending, depthWrite: false });
+        const ring = new THREE.Mesh(new THREE.TorusGeometry(0.62, 0.035, 8, 40), this.clashRingMat);
+        g.add(ring);
+        // a pin so the clash reads from a distance
+        const pin = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 1.7, 6), this.clashCoreMat);
+        pin.position.y = 0.85;
+        g.add(pin);
+        const pinHead = new THREE.Mesh(new THREE.SphereGeometry(0.14, 12, 12), this.clashCoreMat);
+        pinHead.position.y = 1.78;
+        g.add(pinHead);
+        g.visible = false;
+        this.clashGroup = g;
+    }
+    /* ---------------------------------------------------------------- */
+    /* fx                                                                */
+    /* ---------------------------------------------------------------- */
+    buildFx() {
+        this.scanMat = new THREE.MeshBasicMaterial({ color: 0x4cc9f0, transparent: true, opacity: 0, blending: THREE.NormalBlending, depthWrite: false });
+        this.scanRing = new THREE.Mesh(new THREE.TorusGeometry(17, 0.045, 6, 96), this.scanMat);
+        this.scanRing.rotation.x = -Math.PI / 2;
+        this.scanRing.position.y = 0.06;
+        this.groups.fx.add(this.scanRing);
+    }
+    /* ---------------------------------------------------------------- */
+    /* resize / dispose                                                  */
+    /* ---------------------------------------------------------------- */
+    resize() {
+        const canvas = this.renderer.domElement;
+        const w = Math.max(1, canvas.clientWidth || window.innerWidth);
+        const h = Math.max(1, canvas.clientHeight || window.innerHeight);
+        this.width = w;
+        this.height = h;
+        const dpr = Math.min(window.devicePixelRatio || 1, w < 820 ? 1.5 : 1.6);
+        this.renderer.setPixelRatio(dpr);
+        this.renderer.setSize(w, h, false);
+        this.camera.aspect = w / h;
+        this.camera.updateProjectionMatrix();
+        if (this.composer) {
+            this.composer.setSize(w, h);
+            this.bloom?.setSize(w, h);
+        }
+    }
+    dispose() {
+        this.composer?.dispose();
+        this.scene.traverse((obj) => {
+            const mesh = obj;
+            if (mesh.geometry)
+                mesh.geometry.dispose();
+        });
+        Object.values(this.mats).forEach((m) => m.dispose());
+        this.renderer.dispose();
+    }
+    /* ---------------------------------------------------------------- */
+    /* per-frame update                                                  */
+    /* ---------------------------------------------------------------- */
+    update(p, t, dt, pointer) {
+        // 1. reveals
+        for (const r of this.reveals) {
+            const k = smoothstep(clamp01((p - r.start) / Math.max(1e-4, r.end - r.start)));
+            if (r.mode === 'count') {
+                r.obj.count = Math.floor(k * (r.total ?? 0));
+                continue;
+            }
+            r.obj.scale.set(r.axes.includes('x') ? Math.max(0.0001, k) * r.baseScale.x : r.baseScale.x, r.axes.includes('y') ? Math.max(0.0001, k) * r.baseScale.y : r.baseScale.y, r.axes.includes('z') ? Math.max(0.0001, k) * r.baseScale.z : r.baseScale.z);
+        }
+        // 2. system energisation
+        const mechK = clamp01((p - 0.2) / 0.04);
+        const elecK = clamp01((p - 0.335) / 0.04);
+        const plumbK = clamp01((p - 0.45) / 0.04);
+        const fireK = clamp01((p - 0.575) / 0.04);
+        const resolveK = smoothstep(clamp01((p - 0.825) / 0.055));
+        const sprayK = clamp01((p - 0.61) / 0.03) * (1 - clamp01((p - 0.72) / 0.04));
+        const clashK = clamp01((p - 0.69) / 0.02) * (1 - clamp01((p - 0.9) / 0.02));
+        const M = this.mats;
+        const boost = this.useBloom ? 1 : 1.22;
+        M.mech.emissiveIntensity = (0.24 + 0.55 * mechK + 0.07 * Math.sin(t * 2.1) * mechK) * boost * (1 - 0.45 * clashK);
+        M.mechDark.emissiveIntensity = (0.18 + 0.34 * mechK) * boost * (1 - 0.4 * clashK);
+        M.mechBright.emissiveIntensity = (0.28 + 0.72 * mechK + 0.14 * Math.sin(t * 3.1) * mechK) * boost * (1 - 0.55 * clashK);
+        M.elec.emissiveIntensity = (0.22 + 0.6 * elecK + 0.08 * Math.sin(t * 2.6 + 1) * elecK) * boost * (1 - 0.55 * clashK);
+        M.elecDark.emissiveIntensity = (0.18 + 0.32 * elecK) * boost * (1 - 0.5 * clashK);
+        M.plumb.emissiveIntensity = (0.22 + 0.58 * plumbK + 0.07 * Math.sin(t * 2.3 + 2) * plumbK) * boost * (1 - 0.55 * clashK);
+        M.plumbDark.emissiveIntensity = (0.18 + 0.32 * plumbK) * boost * (1 - 0.5 * clashK);
+        M.plumbBright.emissiveIntensity = (0.26 + 0.68 * plumbK) * boost;
+        M.fire.emissiveIntensity = (0.24 + 0.62 * fireK + 0.08 * Math.sin(t * 2.8 + 3) * fireK) * boost * (1 + 0.3 * clashK);
+        M.fireDark.emissiveIntensity = (0.2 + 0.34 * fireK) * boost;
+        M.fireBright.emissiveIntensity = (0.3 + 0.68 * fireK + 0.36 * sprayK * (0.6 + 0.4 * Math.sin(t * 12))) * boost;
+        M.light.emissiveIntensity = (0.15 + 0.95 * elecK) * boost * (1 - 0.85 * clashK);
+        M.detector.emissiveIntensity = (0.25 + 0.45 * fireK + 0.3 * sprayK * (0.5 + 0.5 * Math.sin(t * 6))) * boost;
+        M.strobe.emissiveIntensity = (0.2 + 0.35 * fireK + 1.3 * sprayK * (Math.sin(t * 9) > 0.2 ? 1 : 0.05)) * boost;
+        M.screen.emissiveIntensity = (0.25 + 0.75 * fireK) * boost;
+        M.rated.emissiveIntensity = (0.12 + 0.5 * fireK) * boost;
+        M.mullion.emissiveIntensity = (0.3 + 0.22 * clamp01(p / 0.1)) * boost;
+        M.concrete.emissiveIntensity = (0.22 + 0.16 * clamp01(p / 0.1)) * boost;
+        // 3. clash branch + marker
+        if (this.clashBranch)
+            this.clashBranch.position.y = 3.5 - 0.34 * resolveK;
+        if (this.clashGroup) {
+            const vis = clamp01((p - 0.696) / 0.02) * (1 - clamp01((p - 0.888) / 0.02));
+            this.clashGroup.visible = vis > 0.01;
+            if (this.clashGroup.visible) {
+                const pulse = 0.5 + 0.5 * Math.sin(t * 5.5);
+                const col = new THREE.Color().setHSL(lerp(0.006, 0.36, resolveK), 0.95, 0.56);
+                this.clashBoxMat.color.copy(col);
+                this.clashCoreMat.color.copy(col);
+                this.clashRingMat.color.copy(col);
+                this.clashBoxMat.opacity = vis * (0.9 - 0.45 * resolveK);
+                this.clashCoreMat.opacity = vis * (0.85 + 0.15 * pulse);
+                this.clashRingMat.opacity = vis * (0.7 - 0.3 * resolveK);
+                const ringScale = 1 + 0.55 * pulse + resolveK * 0.4;
+                this.clashGroup.children[2].scale.setScalar(ringScale);
+                this.clashGroup.children[1].scale.setScalar(0.85 + 0.25 * pulse);
+                this.clashGroup.scale.setScalar(1 + resolveK * 0.12);
+            }
+        }
+        // 4. fan
+        if (this.fan)
+            this.fan.rotation.z -= dt * (0.5 + 2.4 * mechK);
+        // 5. scan ring
+        const scanK = clamp01(p / 0.11);
+        this.scanRing.visible = p < 0.13;
+        this.scanRing.scale.setScalar(0.2 + 1.55 * scanK);
+        this.scanMat.opacity = p < 0.13 ? 0.75 * (1 - clamp01((p - 0.055) / 0.07)) : 0;
+        // 6. flows + spray
+        this.mechFlow.update(t, dt, clamp01((p - 0.245) / 0.03) * (1 - 0.55 * clamp01((p - 0.72) / 0.05)));
+        this.elecFlow.update(t, dt, clamp01((p - 0.355) / 0.03) * (1 - 0.55 * clamp01((p - 0.72) / 0.05)));
+        this.plumbFlow.update(t, dt, clamp01((p - 0.47) / 0.03) * (1 - 0.55 * clamp01((p - 0.72) / 0.05)));
+        this.fireFlow.update(t, dt, clamp01((p - 0.6) / 0.03) * (1 - 0.5 * clamp01((p - 0.74) / 0.05)));
+        this.spray.update(dt, sprayK);
+        // 7. camera
+        this.updateCamera(p, t, pointer);
+        // 8. render
+        if (this.composer)
+            this.composer.render();
+        else
+            this.renderer.render(this.scene, this.camera);
+    }
+    updateCamera(p, t, pointer) {
+        const keys = CAM_KEYS;
+        let i = 0;
+        while (i < keys.length - 2 && p > keys[i + 1].p)
+            i++;
+        const a = keys[i];
+        const b = keys[i + 1];
+        const u = smoothstep(clamp01((p - a.p) / Math.max(1e-4, b.p - a.p)));
+        let px = lerp(a.pos[0], b.pos[0], u);
+        let py = lerp(a.pos[1], b.pos[1], u);
+        let pz = lerp(a.pos[2], b.pos[2], u);
+        let tx = lerp(a.tgt[0], b.tgt[0], u);
+        let ty = lerp(a.tgt[1], b.tgt[1], u);
+        let tz = lerp(a.tgt[2], b.tgt[2], u);
+        const portrait = this.width / this.height < 0.85;
+        if (portrait) {
+            px = tx + (px - tx) * PORTRAIT_ZOOM;
+            pz = tz + (pz - tz) * PORTRAIT_ZOOM;
+            py = ty + (py - ty) * 1.25;
+            ty -= 1.9;
+            px += pointer.x * 1.4;
+            py += -pointer.y * 0.8;
+        }
+        else {
+            tx -= 1.6;
+            ty -= 0.7;
+            px += pointer.x * 0.9;
+            py += -pointer.y * 0.5;
+            tx += pointer.x * 0.25;
+            ty += -pointer.y * 0.15;
+        }
+        // gentle idle drift so the scene is alive even when not scrolling
+        px += Math.sin(t * 0.11) * 0.3;
+        py += Math.sin(t * 0.17) * 0.18;
+        this.camera.position.set(px, py, pz);
+        this.camera.lookAt(tx, ty, tz);
+    }
+}
+
+const sec=document.getElementById('film'),cv=sec.querySelector('canvas'),fc=document.getElementById('fc'),fr=document.getElementById('fr');
+const REAL=[["BIM Modeling Services in USA", "Providing BIM Revit Modeling Services with Quality, Speed, and a Consultative Approach", []], ["BIM Structural Services", "Revit Structural Modeling and Detailing", ["Rebar Detailing", "Precast & Concrete Modeling", "Steel Detailing"]], ["MEP Revit Modeling", "Revit MEP-FP 3D Modeling and Drafting", ["MEP-FP Coordination", "MEP-FP Shop Drawings"]], ["Electrical Design Services", "Lighting Design, Emergency Power System, Load Calculations", ["Cable Scheduling", "Power Riser"]], ["Plumbing Modeling", "Part of our MEP-FP modeling and coordination services", ["Plumbing Coordination"]], ["Fire Protection Modeling", "Fire protection sprinkler modeling", ["Fire Protection Coordination"]], ["Clash Detection Services", "Clash Detection & Reports Generation", ["Hard Clash", "Soft Clash", "Tolerance Clash"]], ["BIM Coordination Services", "On-site & Off-site Coordination", ["Clash Report Generation"]], ["For AEC, Through BIM, UNITED-ly", "Peace of Mind through Quality, Speed and a Consultative Approach", []]];FILM_SCENES.forEach((s,i)=>{const[title,sub,chips]=REAL[i];Object.assign(s,{title,sub,chips,eyebrow:'United-BIM · '+s.rail})});
+fc.innerHTML=FILM_SCENES.map(s=>`<div><small style="color:${s.color}">${s.eyebrow}</small><h2>${s.title}</h2><p>${s.sub}</p><div class="chips">${(s.chips||[]).map(c=>`<span>${c}</span>`).join('')}</div></div>`).join('');
+fr.innerHTML=FILM_SCENES.map(s=>`<button>${s.rail}</button>`).join('');
+const span=()=>sec.offsetHeight-innerHeight,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+[...fr.children].forEach((b,i)=>b.onclick=()=>scrollTo({top:sec.getBoundingClientRect().top+scrollY+span()*FILM_SCENES[i].jump,behavior:'smooth'}));
+let S,p=0,last=performance.now(),mx=0,my=0;const m={x:0,y:0};
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1});
+const tick=now=>{requestAnimationFrame(tick);const dt=Math.min(.05,(now-last)/1000);last=now;const r=sec.getBoundingClientRect();if(r.top>innerHeight||r.bottom<0)return;
+if(!S){try{S=new BuildingScene(cv);new ResizeObserver(()=>S.resize()).observe(cv)}catch(e){console.error(e);S={update(){}}}}
+const t=Math.min(1,Math.max(0,-r.top/span()));p=calm?t:p+(t-p)*(1-Math.exp(-dt/.12));m.x+=(mx-m.x)*.05;m.y+=(my-m.y)*.05;
+let best=0,ba=-1;FILM_SCENES.forEach((s,i)=>{const a=windowAlpha(p,s.from,s.to),el=fc.children[i];el.style.opacity=a;el.style.visibility=a<.004?'hidden':'visible';if(a>ba){ba=a;best=i}});
+[...fr.children].forEach((b,i)=>b.classList.toggle('on',i===best));document.getElementById('fn').textContent=(best+1)+' / '+FILM_SCENES.length;S.update(p,now/1000,dt,m)};
+requestAnimationFrame(tick);
+
+window.init3D(THREE);
+</script></body></html>
